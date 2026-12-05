@@ -1,0 +1,142 @@
+{
+ "v": 1,
+ "m": "Qwen3-8B (Q4_K_M)",
+ "asOf": "2026-11-20T15:50:56Z",
+ "version": "2026-11-20T15:50:56",
+ "h": "9a03af65e14f0f51",
+ "checks": 8,
+ "turn": 22,
+ "ts": 1796460079,
+ "at": "2026-12-05T08:41:19Z",
+ "items": [
+  {
+   "kind": "Forecast",
+   "title": "State Senate: Republicans keep a bare majority",
+   "text": "Republicans lead or are unopposed in 29 of 56 seats, the minimum for a majority. Their closest lead is 1,661 votes, 2.0 points, in SD-32.",
+   "likelihood": "Very likely",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results for every race, Nov 3, 2026",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection",
+     "s": "GA SOS: all races"
+    },
+    {
+     "t": "Georgia Secretary of State, unofficial results: State Senate District 32",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-cc87-08df23e64f0c",
+     "s": "GA SOS: SD-32"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "Recounts possible in HD-103",
+   "text": "Chris Luchey (D) leads Soo Hong (R) by 0.1 points, 35 votes, within the 0.5-point recount margin. A recount may be requested.",
+   "likelihood": "Uncertain",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results: State House District 103",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-0304-08df23e6024d",
+     "s": "GA SOS: HD-103"
+    }
+   ]
+  },
+  {
+   "kind": "Law",
+   "title": "Automatic hand recount for Governor",
+   "text": "A 2026 law requires a hand recount of every ballot in every county when the Governor's race is decided by 0.5% or less. The Secretary of State must order the recount within two business days after the Nov. 9 county certification deadline.",
+   "likelihood": "",
+   "src": [
+    {
+     "t": "O.C.G.A. § 21-2-495, recounts (Justia)",
+     "u": "https://law.justia.com/codes/georgia/title-21/chapter-2/article-12/section-21-2-495/",
+     "s": "O.C.G.A. § 21-2-495(c)"
+    },
+    {
+     "t": "SB 3EX as signed (Office of the Governor)",
+     "u": "https://gov.georgia.gov/document/2026-special-session-signed-legislation/sb-3ex/download",
+     "s": "SB 3EX"
+    }
+   ]
+  },
+  {
+   "kind": "Forecast",
+   "title": "State House: Democrats gain a majority",
+   "text": "Democrats lead or are unopposed in 92 of 180 seats, 1 more than the 91 needed for a majority. Their closest lead is 35 votes, 0.1 points, in HD-103.",
+   "likelihood": "Very likely",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results for every race, Nov 3, 2026",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection",
+     "s": "GA SOS: all races"
+    },
+    {
+     "t": "Georgia Secretary of State, unofficial results: State House District 103",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-0304-08df23e6024d",
+     "s": "GA SOS: HD-103"
+    }
+   ]
+  },
+  {
+   "kind": "Law",
+   "title": "Constitutional amendments take effect Jan 1",
+   "text": "Approved constitutional amendments take effect on January 1, 2027, unless an amendment says otherwise.",
+   "likelihood": "",
+   "src": [
+    {
+     "t": "Georgia Constitution of 1983 as amended through 2024 (University of Georgia School of Law Digital Commons)",
+     "u": "https://digitalcommons.law.uga.edu/ga_constitutions/85",
+     "s": "Ga. Const. art. X, § I, ¶ VI"
+    }
+   ]
+  },
+  {
+   "kind": "Forecast",
+   "title": "Runoff in House District 151",
+   "text": "Mike Cheokas (R) leads Ethan Wolfe (D) by 1,381 votes, 7.0 points. The top two meet in the Dec 1 runoff.",
+   "likelihood": "",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results: State House District 151",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-6c52-08df23e60bed",
+     "s": "GA SOS: HD-151"
+    }
+   ]
+  },
+  {
+   "kind": "Law",
+   "title": "Automatic hand recounts for key races",
+   "text": "A 2026 law requires a hand recount of every ballot in every county when the race for Governor, Lieutenant Governor, Secretary of State, Attorney General, School Superintendent, or Insurance, Agriculture or Labor Commissioner is decided by 0.5% or less. The Governor's race qualifies.",
+   "likelihood": "",
+   "src": [
+    {
+     "t": "O.C.G.A. § 21-2-495, recounts (Justia)",
+     "u": "https://law.justia.com/codes/georgia/title-21/chapter-2/article-12/section-21-2-495/",
+     "s": "O.C.G.A. § 21-2-495(c)"
+    },
+    {
+     "t": "SB 3EX as signed (Office of the Governor)",
+     "u": "https://gov.georgia.gov/document/2026-special-session-signed-legislation/sb-3ex/download",
+     "s": "SB 3EX"
+    }
+   ]
+  },
+  {
+   "kind": "Law",
+   "title": "Recounts required for Governor, Lt. Gov, SOS, AG, etc.",
+   "text": "A 2026 law requires hand recounts of every ballot in every county for races decided by 0.5% or less, including Governor, Lt. Gov, SOS, AG, and others. The Secretary of State must order the recount within two business days after the Nov. 9 county certification deadline.",
+   "likelihood": "",
+   "src": [
+    {
+     "t": "O.C.G.A. § 21-2-495, recounts (Justia)",
+     "u": "https://law.justia.com/codes/georgia/title-21/chapter-2/article-12/section-21-2-495/",
+     "s": "O.C.G.A. § 21-2-495(c)"
+    },
+    {
+     "t": "SB 3EX as signed (Office of the Governor)",
+     "u": "https://gov.georgia.gov/document/2026-special-session-signed-legislation/sb-3ex/download",
+     "s": "SB 3EX"
+    }
+   ]
+  }
+ ]
+}
