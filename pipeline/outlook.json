@@ -1,0 +1,157 @@
+{
+ "v": 1,
+ "m": "Qwen3-8B (Q4_K_M)",
+ "asOf": "2026-11-20T15:50:56Z",
+ "version": "2026-11-20T15:50:56",
+ "h": "d1ec97360b8723fd",
+ "checks": 8,
+ "turn": 33,
+ "ts": 1797070713,
+ "at": "2026-12-12T10:18:33Z",
+ "items": [
+  {
+   "kind": "Forecast",
+   "title": "Statewide races: Democrats win all but one office",
+   "text": "Keisha Lance Bottoms leads Rick Jackson by 8.7 points, Lydia Powell by 9.3 points, and Tanya Miller by 11.1 points. Only the Commissioner of Agriculture race is within 5 points, with Katherine E. Juhan-Arnold leading Tyler Harper by 7.7 points.",
+   "likelihood": "Very likely",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results: Governor",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-0434-08df23e5ff46",
+     "s": "GA SOS: Governor"
+    },
+    {
+     "t": "Georgia Secretary of State, unofficial results: State School Superintendent",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-9c9f-08df23e5ff60",
+     "s": "GA SOS: School Superintendent"
+    },
+    {
+     "t": "Georgia Secretary of State, unofficial results: Attorney General",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-32b9-08df23e5ff57",
+     "s": "GA SOS: Attorney General"
+    },
+    {
+     "t": "Georgia Secretary of State, unofficial results: Commissioner of Agriculture",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-2126-08df23e5ff5a",
+     "s": "GA SOS: Agriculture Comm."
+    }
+   ]
+  },
+  {
+   "kind": "Forecast",
+   "title": "State Senate: Republicans keep a bare majority",
+   "text": "Republicans lead or are unopposed in 29 of 56 seats, the minimum for a majority. Their closest lead is 1,661 votes, 2.0 points, in SD-32.",
+   "likelihood": "Very likely",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results for every race, Nov 3, 2026",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection",
+     "s": "GA SOS: all races"
+    },
+    {
+     "t": "Georgia Secretary of State, unofficial results: State Senate District 32",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-cc87-08df23e64f0c",
+     "s": "GA SOS: SD-32"
+    }
+   ]
+  },
+  {
+   "kind": "Forecast",
+   "title": "State House: Democrats gain a majority",
+   "text": "Democrats lead or are unopposed in 92 of 180 seats, 1 more than the 91 needed for a majority. Their closest lead is 35 votes, 0.1 points, in HD-103.",
+   "likelihood": "Very likely",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results for every race, Nov 3, 2026",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection",
+     "s": "GA SOS: all races"
+    },
+    {
+     "t": "Georgia Secretary of State, unofficial results: State House District 103",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-0304-08df23e6024d",
+     "s": "GA SOS: HD-103"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "Runoff for HD-151: Mike Cheokas leads Ethan Wolfe by 7.0 points",
+   "text": "The top two candidates, Mike Cheokas (R) and Ethan Wolfe (D), will face off in a runoff on Dec 1. The margin is 1,381 votes, 7.0 points.",
+   "likelihood": "Uncertain",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results: State House District 151",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-6c52-08df23e60bed",
+     "s": "GA SOS: HD-151"
+    }
+   ]
+  },
+  {
+   "kind": "Forecast",
+   "title": "Constitutional amendments pass with wide margins",
+   "text": "Yes votes for Amendments 1, 2, and 3 exceeded No votes by 7.7, 36.7, and 55.5 points, respectively. All amendments will take effect on Jan 1, 2027.",
+   "likelihood": "Very likely",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results: Constitutional Amendment 1",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-3447-08df23e5ff70",
+     "s": "GA SOS: Amendment 1"
+    },
+    {
+     "t": "Georgia Secretary of State, unofficial results: Constitutional Amendment 2",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-c8e6-08df23e5ff71",
+     "s": "GA SOS: Amendment 2"
+    },
+    {
+     "t": "Georgia Secretary of State, unofficial results: Constitutional Amendment 3",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-7ca3-08df23e5ff73",
+     "s": "GA SOS: Amendment 3"
+    }
+   ]
+  },
+  {
+   "kind": "Law",
+   "title": "Automatic hand recounts for key races",
+   "text": "A 2026 law requires hand recounts for races decided by 0.5% or less, including Governor, Lieutenant Governor, Secretary of State, Attorney General, and others. The Secretary of State must order these within two business days after certification.",
+   "likelihood": "",
+   "src": [
+    {
+     "t": "O.C.G.A. § 21-2-495, recounts (Justia)",
+     "u": "https://law.justia.com/codes/georgia/title-21/chapter-2/article-12/section-21-2-495/",
+     "s": "O.C.G.A. § 21-2-495(c)"
+    },
+    {
+     "t": "SB 3EX as signed (Office of the Governor)",
+     "u": "https://gov.georgia.gov/document/2026-special-session-signed-legislation/sb-3ex/download",
+     "s": "SB 3EX"
+    }
+   ]
+  },
+  {
+   "kind": "Watch",
+   "title": "Runoff for HD-151 set",
+   "text": "The Dec 1 runoff for House District 151 is set. The top two candidates, Mike Cheokas (R) and Ethan Wolfe (D), will face off after no candidate won a majority.",
+   "likelihood": "Uncertain",
+   "src": [
+    {
+     "t": "Georgia Secretary of State, unofficial results: State House District 151",
+     "u": "https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-6c52-08df23e60bed",
+     "s": "GA SOS: HD-151"
+    }
+   ]
+  },
+  {
+   "kind": "Law",
+   "title": "Constitutional amendments take effect Jan 1",
+   "text": "Approved constitutional amendments take effect on January 1, 2027, unless an amendment specifies otherwise. Amendments ratified on Nov 3, 2026, will take effect on Jan 1, 2027.",
+   "likelihood": "",
+   "src": [
+    {
+     "t": "Georgia Constitution of 1983 as amended through 2024 (University of Georgia School of Law Digital Commons)",
+     "u": "https://digitalcommons.law.uga.edu/ga_constitutions/85",
+     "s": "Ga. Const. art. X, § I, ¶ VI"
+    }
+   ]
+  }
+ ]
+}
