@@ -1,0 +1,3502 @@
+{
+ "updated": "2026-12-26T16:50:36+00:00",
+ "window": "2026-12-16 to 2026-12-26",
+ "items": [
+  {
+   "t": "Incoming Democratic Congress raises hopes for bipartisan immigration package",
+   "u": "https://nowgeorgia.com/incoming-democratic-congress-raises-hopes-for-bipartisan-immigration-package/",
+   "s": "Now Habersham",
+   "d": "2026-12-26",
+   "sum": "Incoming Democratic leaders plan to reintroduce a comprehensive immigration bill, the Dignity Act, in the new Congress. The bill includes a path to citizenship for about 500,000 Dreamers and aims to address border enforcement and asylum laws, with support from both Democrats and Republicans.",
+   "tags": [
+    "congress"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "WASHINGTON (States Newsroom) — A bipartisan pair of House members plan to reintroduce their comprehensive immigration package at the dawn of the new Congress next month, but while incoming Democratic majorities in both chambers make passage more likely, the measure faces a difficult path to enactment while President Do…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Lisa Cupid takes leadership role on Georgia transition team",
+   "u": "https://cobbcountycourier.com/2026/12/lisa-cupid-takes-leadership-role-on-georgia-transition-team/",
+   "s": "cobbcountycourier.com",
+   "d": "2026-12-26",
+   "sum": "Lisa Cupid, Cobb BOC Chairwoman, was appointed vice chair of Georgia Gov.-elect Keisha Lance Bottoms’ transition team’s “Government That Works” Advisory Committee. She will help develop recommendations on government services for the incoming administration, contributing to the transition team’s final report expected in January 2027.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Cobb"
+   ],
+   "sw": 1,
+   "ex": "According to an announcement on the Cobb County website, Cobb BOC Chairwoman Lisa Cupid has been appointed vice chair of the “Government That Works” Advisory Committee, part of Georgia Gov.-elect",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump administration warns American tourists of reported Christmas ban in Maldives",
+   "u": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives",
+   "s": "foxnews.com",
+   "d": "2026-12-26",
+   "sum": "The Trump administration warned American tourists about a reported Christmas ban in the Maldives. The State Department said it would assist U.S. citizens affected by the directive.",
+   "tags": [
+    "white house",
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The State Department is vowing to help U.S. citizens after a reported Maldives directive called for banning Christmas celebrations across the island nation.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Broadcast networks’ 2026 anti-Trump meltdown: Late-night attacks and anchor bias",
+   "u": "https://www.foxnews.com/opinion/broadcast-networks-2026-anti-trump-meltdown-late-night-attacks-anchor-bias",
+   "s": "foxnews.com",
+   "d": "2026-12-26",
+   "sum": "Stephen Colbert and Jimmy Kimmel led a year of anti-Trump rhetoric on the broadcast networks, from ICE attacks in Minneapolis to jokes about Trump's death.",
+   "tags": [
+    "white house",
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Stephen Colbert and Jimmy Kimmel led a year of anti-Trump rhetoric on the broadcast networks, from ICE attacks in Minneapolis to jokes about Trump's death.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "talks about the text, not the news"
+    ]
+   }
+  },
+  {
+   "t": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+   "u": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+   "s": "CBS News",
+   "d": "2026-12-26",
+   "sum": "Russia launched a missile attack on Kyiv after a two-day Christmas ceasefire ended, according to Kyiv's mayor. The attack occurred as the ceasefire expired.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
+   "u": "https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
+   "s": "foxnews.com",
+   "d": "2026-12-26",
+   "sum": "Treasury Secretary Scott Bessent responded to Maxine Waters' demand during a House Financial Services Committee hearing in 2026. The exchange occurred during a fiery hearing where Waters asked Bessent to \"shut him up.",
+   "tags": [
+    "congress",
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Treasury Secretary Scott Bessent fired back at Maxine Waters' \"Can you shut him up?\" demand during a fiery House Financial Services Committee hearing.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
+   "u": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
+   "s": "foxnews.com",
+   "d": "2026-12-26",
+   "sum": "Supreme Court Justice Ketanji Brown Jackson used a Japan wallet analogy in a birthright citizenship case. John Sauer criticized her argument over jurisdiction.",
+   "tags": [
+    "courts",
+    "elections"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Supreme Court Justice Ketanji Brown Jackson's Japan wallet analogy in the birthright citizenship case drew fire from John Sauer over jurisdiction.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Ahead of 2028, Vance navigates the VP trap",
+   "u": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "s": "NPR",
+   "d": "2026-12-26",
+   "sum": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: faces, challenges, securing, presidential, despite, role"
+    ]
+   }
+  },
+  {
+   "t": "Commissioners approve appeal during special called meeting",
+   "u": "https://americustimesrecorder.com/2026/12/26/commissioners-approve-appeal-during-special-called-meeting/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-26",
+   "sum": "Sumter County Board of Commissioners approved an appeal against an $81,815 penalty from the Georgia Department of Revenue due to tax digest deficiencies. The County aims to file the 2026 Digest by the end of December and seek a permanent waiver of the fine.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "The Sumter County Board of Commissioners held a called meeting on Dec. 22.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Chip Baker on Chattanooga Company: ‘If you don’t like change, you will hate irrelevance’",
+   "u": "https://www.timesfreepress.com/news/2026/dec/25/chip-baker-on-chattanooga-company-if-you-dont-like-change-you-will-hate-irrelevance/",
+   "s": "timesfreepress.com",
+   "d": "2026-12-25",
+   "sum": "Chip Baker and his wife, Karlette, moved to Chattanooga in 1992 when Baker became administrator of Children’s Hospital at Erlanger. Before his election to the Hamilton County Commission, he helped bring thousands of people to downtown Chattanooga for Riverbend, the city’s signature music festival.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Harris",
+    "Paulding"
+   ],
+   "ex": "Long before Chip Baker was elected to the Hamilton County Commission, he was helping bring thousands of people to downtown Chattanooga for Riverbend, once the city’s signature music festival. Baker and his wife, Karlette, moved from Dallas to Chattanooga in 1992 when he became administrator of Children’s Hospital at Er…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump questions suspected Russian sabotage behind Serbia blasts",
+   "u": "https://www.timesfreepress.com/news/2026/dec/25/trump-questions-suspected-russian-sabotage-behind-serbia-blasts/",
+   "s": "timesfreepress.com",
+   "d": "2026-12-25",
+   "sum": "President Donald Trump questioned whether Russia was responsible for deadly blasts at an explosives plant in Serbia on Dec. 12, saying he wouldn't know and asking why it would be Russia.",
+   "tags": [
+    "white house"
+   ],
+   "also": [
+    {
+     "s": "11Alive (WXIA)",
+     "u": "https://www.11alive.com/article/news/nation-world/president-donald-trump-russian-serbia/507-2240684d-b559-41b4-adf0-b53e71794896",
+     "auto": 1
+    }
+   ],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "WASHINGTON (AP) — President Donald Trump on Thursday questioned whether Russia was responsible for deadly blasts this month at an explosives plant in Serbia, continuing his pattern of deference toward Moscow and the country’s leader, Vladimir Putin. Asked by a reporter if Russia was behind the Dec.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+   "u": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
+   "s": "PBS News",
+   "d": "2026-12-25",
+   "sum": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW joined William Brangham to discuss politics, including the 119th Congress's accomplishments, the incoming Democratic majority, Trump's foreign policy focus, and AI threats in 2027. The discussion covered key developments and expectations for the upcoming year.",
+   "tags": [
+    "congress",
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including what the 119th Congress accomplished, what to expect from the incoming Democratic majority, President Trump's focus on foreign policy and the threat of AI in 2027.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Democrats are calling Hegseth to testify about the Iran war",
+   "u": "https://nowgeorgia.com/democrats-are-calling-hegseth-to-testify-about-the-iran-war/",
+   "s": "Now Habersham",
+   "d": "2026-12-25",
+   "sum": "Democrats plan to hold oversight hearings on the Iran war in January, summoning Defense Secretary Pete Hegseth and other military officials to testify. This would be the first such hearings since Democrats gained control of Congress in November, following concerns over the war's costs and conduct.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "WASHINGTON (AP) — A leading Democratic senator said this week that he is planning a series of oversight hearings focused on the Iran war in January, intending to summon Defense Secretary Pete Hegseth and other U.S. military officials to testify.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Georgia abortion law: Democrats push changes ahead of 2027 session",
+   "u": "https://www.fox5atlanta.com/news/georgia-abortion-law-democrats-push-changes-ahead-2027-session",
+   "s": "FOX 5 Atlanta",
+   "d": "2026-12-25",
+   "sum": "Georgia Democrats, including Rep. Shea Roberts, plan to push changes to the state's six-week abortion ban ahead of the 2027 legislative session, while Republicans like Sen. Ed Setzler defend the current law, citing exceptions for rape, incest, and medical emergencies. Roberts argues the law leads to preventable deaths, while Setzler emphasizes protections for fetal life.",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "Georgia lawmakers are heading into a divided legislative session over the state's abortion law as Democrats eye changes and Republicans vow to defend the current six-week ban. Georgia abortion law debate intensifies Democratic Rep.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Local History: Before he was mayor, Richard Hardy led a cement company town",
+   "u": "https://www.timesfreepress.com/news/2026/dec/25/local-history-before-he-was-mayor-richard-hardy-led-a-cement-company-town/",
+   "s": "timesfreepress.com",
+   "d": "2026-12-25",
+   "sum": "The article begins a series about Richard Hardy, who led a cement company town before becoming mayor. It mentions Richard City, Hardy Elementary School, and Richard Hardy Memorial School in Marion County and Chattanooga.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Marion"
+   ],
+   "ex": "Editor’s note: first in a series of two. If you live in Southeast Tennessee, you have probably heard of Richard City, or Richard Hardy Memorial School in Marion County, or Hardy Elementary School in Chattanooga.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Chattooga County Native Spencer Davis Appointed Catoosa County Solicitor General",
+   "u": "https://chattooga1180.com/chattooga-county-native-spencer-davis-appointed-catoosa-county-solicitor-general/",
+   "s": "chattooga1180.com",
+   "d": "2026-12-25",
+   "sum": "Spencer C. Davis, a Chattooga County native, was appointed solicitor general of Catoosa County State Court by Governor Brian Kemp on December 23. His term expires December 31, 2028, and he will prosecute misdemeanor criminal cases in the county.",
+   "tags": [
+    "governor",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Chattooga",
+    "Catoosa",
+    "Walker",
+    "Bartow"
+   ],
+   "ex": "Chattooga County native and Northwest Georgia attorney Spencer C. Davis has been appointed solicitor general of the State Court of Catoosa County by Governor Brian… Read more",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Chattooga County Budgets Nearly $2.2 Million for Courts and Judicial Services in 2027",
+   "u": "https://chattooga1180.com/chattooga-county-budgets-nearly-2-2-million-for-courts-and-judicial-services-in-2027/",
+   "s": "chattooga1180.com",
+   "d": "2026-12-25",
+   "sum": "A closer examination of Chattooga County’s 2027 budget shows that nearly $2.2 million is earmarked for the operation of the county’s courts, judicial services and… Read more",
+   "tags": [
+    "budget",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Chattooga"
+   ],
+   "ex": "A closer examination of Chattooga County’s 2027 budget shows that nearly $2.2 million is earmarked for the operation of the county’s courts, judicial services and… Read more",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "number 8.5% not in the source"
+    ]
+   }
+  },
+  {
+   "t": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+   "u": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act",
+   "s": "PBS News",
+   "d": "2026-12-25",
+   "sum": "U.S. wildlife officials were left in the dark when Trump changed the Endangered Species Act. The change, finalized after Trump's actions, could benefit land developers, oil and gas companies, and other industries by disrupting enforcement of the 1973 act.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The change has since been finalized and could benefit land developers, oil and gas companies and other industries by disrupting enforcement of the 1973 species act.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid",
+   "u": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
+   "s": "PBS News",
+   "d": "2026-12-25",
+   "sum": "Khanna, a California representative, plans to pitch a 21st-century 'New Deal' as he considers a White House bid. His proposals include taxing billionaire fortunes, boosting workers' organizing rights, and more than tripling the minimum wage.",
+   "tags": [
+    "white house",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The California representative's proposals include taxing billionaire fortunes, boosting workers' organizing rights and more than tripling the minimum wage.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump marks Christmas with holiday greetings and political grievances",
+   "u": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
+   "s": "CBS News",
+   "d": "2026-12-25",
+   "sum": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: 372-word, expressing, criticizing, message, included, various"
+    ]
+   }
+  },
+  {
+   "t": "South Georgia flooding washes out roads, prompts evacuations",
+   "u": "https://www.fox5atlanta.com/news/south-georgia-flooding-washes-out-roads-prompts-evacuations",
+   "s": "FOX 5 Atlanta",
+   "d": "2026-12-25",
+   "sum": "Gov. Brian Kemp declared a state of emergency in South and coastal Georgia on Thursday due to heavy rainfall causing widespread flooding. The decision followed reports of washed-out roads and evacuations.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "Gov. Brian Kemp declared a state of emergency Thursday after heavy rainfall caused widespread flooding across South and coastal Georgia.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "A portrait unveiling and transition talks: Kemp wraps up time as Georgia’s governor",
+   "u": "https://roughdraftatlanta.com/2026/12/25/gov-brian-kemp-portrait-transition/",
+   "s": "Reporter Newspapers",
+   "d": "2026-12-25",
+   "sum": "Gov. Brian Kemp unveiled a portrait with his wife at the Georgia Capitol, marking his departure as governor. Democrat Keisha Lance Bottoms will become Georgia's next governor on January 12 after defeating Kemp's endorsed candidate.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "Gov. Brian Kemp unveiled his official portrait and met with Gov.-elect Keisha Lance Bottoms as he prepares to leave office.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Hinesville council welcomes town hall turnout, questions",
+   "u": "https://coastalcourier.com/news/hinesville-council-welcomes-town-hall-turnout-questions/",
+   "s": "Coastal Courier",
+   "d": "2026-12-24",
+   "sum": "Hinesville City Council members held a town hall meeting at the Business Innovation Center last week. The event, fulfilling Council member Diana Reid’s longtime goal, saw a delighted turnout with questions ranging from road work to literacy efforts.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Liberty"
+   ],
+   "ex": "Questions ranged from road work to roundabouts to door-to-door marketers and to literacy efforts, with more in between, for Hinesville City Council members. Council members held a town hall last week at the Business Innovation Center, fulfilling a longtime goal of Council member Diana Reid’s, and were delighted with th…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Boro and Bulloch requests for 8% lodging tax directed to Georgia Legislature in 2027",
+   "u": "https://www.statesboroherald.com/local/boro-and-bulloch-requests-for-8-lodging-tax-directed-to-georgia-legislature-in-2027/",
+   "s": "Statesboro Herald",
+   "d": "2026-12-24",
+   "sum": "Statesboro City Council and Bulloch County Board of Commissioners requested legislation to increase the lodging tax to 8% in both jurisdictions during the Georgia General Assembly's 2027 session starting Jan. 11. The current rates are 5% in the county and 6% in the city.",
+   "tags": [
+    "legislature",
+    "local",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Bulloch"
+   ],
+   "sw": 1,
+   "ex": "With the Georgia General Assembly’s 2027 session set to begin Jan. 11, Statesboro City Council and the Bulloch County Board of Commissioners have made requests to the area delegation for legislation that would increase the lodging, or “hotel-motel” tax from the county’s current 5% and the city’s current 6% to be 8% in…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "STC gets $202K grant to promote driver safety",
+   "u": "https://coastalcourier.com/news/stc-gets-202k-grant-to-promote-driver-safety/",
+   "s": "Coastal Courier",
+   "d": "2026-12-24",
+   "sum": "Savannah Technical College received a $202,435.61 grant from the Governor’s Office of Highway Safety. The funds support the \"Building a Legacy of Safety: The Coastal Georgia Center for Driver Safety\" project at the Coastal Georgia Center for Driver’s Safety and Education.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Chatham"
+   ],
+   "ex": "Savannah Technical College had received a $202,435.61 grant from the Governor’s Office of Highway Safety (GOHS) for “Building a Legacy of Safety: The Coastal Georgia Center for Driver Safety,” a project of the college’s Coastal Georgia Center for Driver’s Safety and Education, the hub for drivers ed across the Coastal…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Atlanta ICE officer sexual assault: Attorney says 2 women made claims",
+   "u": "https://www.fox5atlanta.com/news/atlanta-ice-officer-sexual-assault-attorney-says-2-women-made-claims",
+   "s": "FOX 5 Atlanta",
+   "d": "2026-12-24",
+   "sum": "An Atlanta ICE officer is accused of sexually assaulting two women during detainee transports in December and June. Both incidents are under investigation, with one woman receiving a one-year stay of removal after reporting the assault.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "An Atlanta immigration attorney says two women have accused the same federal immigration officer of sexually assaulting them during detainee transports six months apart. The allegations have sparked calls for immediate changes to how federal authorities transfer women in custody.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump says he'll sign bill to tighten AI chip export restrictions",
+   "u": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/",
+   "s": "CBS News",
+   "d": "2026-12-24",
+   "sum": "President Trump said he would sign a bill to tighten AI chip export restrictions. He told NBC News he would sign the export controls bill into law \"soon, as it gets sent to me.",
+   "tags": [
+    "white house"
+   ],
+   "also": [
+    {
+     "s": "CBS News",
+     "u": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+     "auto": 1
+    },
+    {
+     "s": "CBS News",
+     "u": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+     "auto": 1
+    }
+   ],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations about the bill because he said it would provoke a large-scale trade war with China.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Kennesaw State receives Governor’s Office of Highway Safety grant for 20th straight year",
+   "u": "https://cobbcountycourier.com/2026/12/kennesaw-state-receives-governors-office-of-highway-safety-grant-for-20th-straight-year/",
+   "s": "cobbcountycourier.com",
+   "d": "2026-12-24",
+   "sum": "Kennesaw State University received a grant from the Governor’s Office of Highway Safety for the 20th consecutive year to participate in the Georgia Young Adult Program. The grant supports initiatives aimed at reducing traffic crashes and promoting safe driving behaviors among young adults.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "[This article first appeared on the Kennesaw State University website, republished with permission] Kennesaw State University’s Health Promotion and Wellness, housed in the Division of Student Affairs, has received a grant",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump signs farm bill, along with order weakening food assistance provision",
+   "u": "https://cobbcountycourier.com/2026/12/trump-signs-farm-bill-along-with-order-weakening-food-assistance-provision/",
+   "s": "cobbcountycourier.com",
+   "d": "2026-12-24",
+   "sum": "by Ashley Murray, Georgia Recorder, [This article first appeared in the Georgia Recorder, republished with permission] December 23, 2026 WASHINGTON — President Donald Trump signed a farm policy bill Wednesday",
+   "tags": [
+    "white house"
+   ],
+   "also": [
+    {
+     "s": "CBS News",
+     "u": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+     "auto": 1
+    }
+   ],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "by Ashley Murray, Georgia Recorder, [This article first appeared in the Georgia Recorder, republished with permission] December 23, 2026 WASHINGTON — President Donald Trump signed a farm policy bill Wednesday",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "numbers $1.4, 15% are not together in one sentence of the source"
+    ]
+   }
+  },
+  {
+   "t": "After 21 years and a bitter race, Rob Pitts eyes his next chapter",
+   "u": "https://www.fox5atlanta.com/news/after-21-years-bitter-race-rob-pitts-eyes-his-next-chapter",
+   "s": "FOX 5 Atlanta",
+   "d": "2026-12-24",
+   "sum": "Fulton County Commission Chairwoman-elect Mo Ivory will take the oath of office on Jan. 2, 2027, succeeding outgoing Chairman Rob Pitts after 21 years on the board and a rocky transition.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Fulton",
+    "DeKalb"
+   ],
+   "ex": "Fulton County Commission Chairwoman-elect Mo Ivory will take the oath of office on Jan. 2, 2027, succeeding outgoing Chairman Rob Pitts after 21 years on the board and a rocky transition.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "number 9 not in the source"
+    ]
+   }
+  },
+  {
+   "t": "Taking Stock of the Trump Administration’s Impact on America’s Health",
+   "u": "https://cobbcountycourier.com/2026/12/taking-stock-of-the-trump-administrations-impact-on-americas-health/",
+   "s": "cobbcountycourier.com",
+   "d": "2026-12-24",
+   "sum": "Donald Trump's administration, including Robert F. Kennedy Jr., implemented 19 healthcare and public health changes by December 2026, leading to predictions of rising HIV and vaccine-preventable diseases, worsening mental and dental health, and delayed chronic care treatment. The White House claimed obesity rates have decreased and life expectancy increased since Trump took office.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "This article by Amy Maxmen, Arthur Allen, Rachana Pradhan, Brett Kelman, Julie Appleby, and Sarah Jane Tribble first appeared in KFF Health News, republished with permission. Dec.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Forsyth County mom returns home a year and a half after being detained and deported by ICE",
+   "u": "https://www.forsythnews.com/life/people/forsyth-county-mom-returns-home-a-year-and-a-half-after-being-detained-and-deported-by-ice/",
+   "s": "Forsyth County News",
+   "d": "2026-12-24",
+   "sum": "A Forsyth County mother of three was detained and deported by ICE over a year and a half ago. She has returned home for Christmas.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "A Forsyth County mother of three is home for Christmas more than a year and a half after federal immigration agents detained her in her neighborhood, her family says.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Forsyth County Commissioner Todd Levent sets agenda for his final term",
+   "u": "https://www.forsythnews.com/news/politics/forsyth-county-commissioner-todd-levent-sets-agenda-for-his-final-term/",
+   "s": "Forsyth County News",
+   "d": "2026-12-24",
+   "sum": "Todd Levent, a Republican, was reelected to a fifth term as Forsyth County District 3 commissioner. He plans to use his final four years in office to complete initiatives he started.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Forsyth"
+   ],
+   "ex": "Todd Levent, a Republican reelected to a fifth term as District 3 commissioner, says he wants to use his final four years finishing what he started.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "U.S. military to provide planes to support Trump's deportation efforts",
+   "u": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+   "s": "CBS News",
+   "d": "2026-12-24",
+   "sum": "The U.S. military has approved 800 flight hours to support immigration enforcement efforts through September 2027, according to a Pentagon memo. The Defense Department announced the decision in a memo.",
+   "tags": [
+    "white house",
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines",
+   "u": "https://www.wrganews.com/2026/12/24/christmas-comes-early-for-trump-as-federal-judge-tosses-lawsuit-and-more-top-headlines/",
+   "s": "wrganews.com",
+   "d": "2026-12-24",
+   "sum": "A federal judge dismissed a lawsuit against Trump's presidential library. A deadly Christmas storm threatens 100 million Americans with flooding.",
+   "tags": [
+    "white house",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "New school board members sworn in",
+   "u": "https://coastalcourier.com/news/new-school-board-members-sworn-in/",
+   "s": "Coastal Courier",
+   "d": "2026-12-24",
+   "sum": "New school board members Rev. Richard Hayes and Terry Cook were sworn in on Sunday afternoon in Liberty County. Chair Verdell Jones and Dr. Chante Baker Martin also retook their oaths of office.",
+   "tags": [
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Liberty"
+   ],
+   "ex": "The Liberty County Board of Education welcomed its two newest members Sunday afternoon. Rev.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Opinion: Post-Trump healing requires renewed appreciation for government",
+   "u": "https://www.timesfreepress.com/news/2026/dec/24/opinion-post-trump-healing-requires-renewed-appreciation-for-government/",
+   "s": "timesfreepress.com",
+   "d": "2026-12-24",
+   "sum": "Americans who detest public schools probably detest the U.S. Postal Service as well.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Americans who detest public schools probably detest the U.S. Postal Service as well.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: article, discusses, sentiment, toward, various, agencies"
+    ]
+   }
+  },
+  {
+   "t": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
+   "u": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+   "s": "ProPublica",
+   "d": "2026-12-24",
+   "sum": "DHS disclosed that ICE agents arrested at least 6,835 U.S. citizens since the start of Trump's second administration. The figures include arrests for nonimmigration crimes and contradict previous administration claims of denying detentions of citizens.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The post DHS Denied Detaining U.S. Citizens, But We Found Hundreds.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump admin appeals ruling that nixed work requirements for ‘medically frail’ Medicaid patients",
+   "u": "https://stateline.org/2026/12/23/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/",
+   "s": "Stateline",
+   "d": "2026-12-23",
+   "sum": "The Trump administration appealed a federal judge's ruling that struck down work requirements for medically frail Medicaid patients. The decision was made by a federal judge in response to the administration's guidelines that included such patients in work requirements.",
+   "tags": [
+    "white house",
+    "courts",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The Trump administration this week appealed a federal judge’s decision that struck down federal requirements that some of the sickest Medicaid patients prove they were too “medically frail” to meet work requirements. Under administration guidelines issued this summer, new work requirements for Medicaid recipients had i…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Rep. Kim Schofield: Poverty is a Policy Choice",
+   "u": "https://house-press.com/rep-kim-schofield-poverty-is-a-policy-choice/",
+   "s": "house-press.com",
+   "d": "2026-12-23",
+   "sum": "By State Representative Kim Schofield (D-Atlanta) (682 words) Imagine being a 12-year-old girl who wears the same ill-fitting bra every day, relies on hand-me-downs that no longer fit her developing body or sits on the sidelines during sports because her family cannot afford a supportive sports bra. Imagine starting yo…",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "DeKalb",
+    "Fulton"
+   ],
+   "ex": "By State Representative Kim Schofield (D-Atlanta) (682 words) Imagine being a 12-year-old girl who wears the same ill-fitting bra every day, relies on hand-me-downs that no longer fit her developing body or sits on the sidelines during sports because her family cannot afford a supportive sports bra. Imagine starting yo…",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: highlighted, issue, impacting, access, like, citing"
+    ]
+   }
+  },
+  {
+   "t": "Georgia Department of Labor’s MyUI Claimant Portal Now Open",
+   "u": "https://921wlhr.com/georgia-department-of-labors-myui-claimant-portal-now-open/",
+   "s": "921wlhr.com",
+   "d": "2026-12-23",
+   "sum": "The Georgia Department of Labor reopened the MyUI Claimant Portal and other services after a security review, allowing claimants to request payments for the last week. Claimants must verify their identity through ID.me before payments are released, and benefits will be issued by direct deposit or debit card once processed.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Georgia’s unemployment insurance system is back online following a thorough security review, and the Georgia Department of Labor (GDOL) has resumed processing benefit payments. The MyUI Claimant Portal, Employer Portal, Child Labor Youth Work Permit Application, and Minors in Entertainment Portal are available again at…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Commentary: Georgia paid for its children’s care. Did they get it?",
+   "u": "https://georgiarecorder.com/2026/12/23/georgia-paid-for-its-childrens-care-did-they-get-it/",
+   "s": "Georgia Recorder",
+   "d": "2026-12-23",
+   "sum": "This fall, Katie White’s foster son lost his specialized autism therapy. The Cobb County boy had been receiving Medicaid-funded treatment until Amerigroup — the private company Georgia pays to manage health care for foster children — cut reimbursement rates for certain autism services by 30%.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Cobb"
+   ],
+   "ex": "This fall, Katie White’s foster son lost his specialized autism therapy. The Cobb County boy had been receiving Medicaid-funded treatment until Amerigroup — the private company Georgia pays to manage health care for foster children — cut reimbursement rates for certain autism services by 30%.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "number 2023, not in the source"
+    ]
+   }
+  },
+  {
+   "t": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
+   "u": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
+   "s": "ProPublica",
+   "d": "2026-12-23",
+   "sum": "A man from Central Asia was detained by ICE during Operation Metro Surge in Minnesota in late January. He was held in a 15-by-15-foot cell with 50 others at the Bishop Henry Whipple Federal Building, and was later released after ICE agents found no legal justification for his detention.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "New Georgia Agriculture Commissioner visits Glennville",
+   "u": "https://tattnalljournal.net/local-news/new-georgia-agriculture-commissioner-visits-glennville/",
+   "s": "tattnalljournal.net",
+   "d": "2026-12-23",
+   "sum": "New Georgia Agriculture Commissioner Katherine Juhan-Arnold visited Glennville on December 15, 2026, to tour a medical cannabis farm. She praised the operations and their impact on patients with various conditions.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "Newly elected Georgia Ag Commissioner Katherine Juhan-Arnold visited Glennville this past Tuesday afternoon, December 15, 2026, with her visit to the Botanical Sciences compound on Cecil Anderson Road. This was her first visit to a medical cannabis farm in Georgia.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Georgia’s Insurance Commissioner-elect Keisha S. Waites to rescind extra fees ordered by exiting incumbent",
+   "u": "https://ocgnews.com/georgias-insurance-commissioner-elect-keisha-s-waites-to-rescind-extra-fees-ordered-by-exiting-incumbent/",
+   "s": "ocgnews.com",
+   "d": "2026-12-23",
+   "sum": "Insurance Commissioner-elect Keisha S. Waites announced she will rescind a directive allowing extra fees for debit and prepaid card payments by Jan. 12. The outgoing commissioner issued the directive on Dec. 18, changing rules that previously limited such fees to credit card processing charges.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Fulton",
+    "DeKalb"
+   ],
+   "ex": "ATLANTA — Insurance and Safety Fire Commissioner-elect Keisha Sean Waites announced on Dec. 23 that she will review a last-minute directive that allows insurance companies to charge Georgians extra fees to pay their bills with a debit or prepaid card.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Rep. Marvin Lim Urges Fannie Mae, Freddie Mac and Other Lenders to Strengthen Oversight of Apartment Safety",
+   "u": "https://house-press.com/rep-marvin-lim-urges-fannie-mae-freddie-mac-and-other-lenders-to-strengthen-oversight-of-apartment-safety/",
+   "s": "house-press.com",
+   "d": "2026-12-23",
+   "sum": "Rep. Marvin Lim (D-Norcross) urged Fannie Mae, Freddie Mac, and other lenders to strengthen oversight of apartment safety after reviewing 11 communities in western Gwinnett County. He asked these entities to examine property assessments, determine if additional inspections are needed, and enforce repairs using their contractual authority.",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Gwinnett"
+   ],
+   "ex": "ATLANTA – State Representative Marvin Lim (D-Norcross) urges Fannie Mae, Freddie Mac and other mortgage lenders and servicers to use their existing inspection and enforcement tools to address unsafe conditions at apartment communities they finance.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Joint Election Equipment Specifications and Standards Committee Releases Final Committee Report",
+   "u": "https://house-press.com/joint-election-equipment-specifications-and-standards-committee-releases-final-committee-report/",
+   "s": "house-press.com",
+   "d": "2026-12-23",
+   "sum": "The Joint Election Equipment Specifications and Standards Committee, co-chaired by Rep. Victor Anderson and Sen. Max Burns, released its final report in Atlanta. The report emphasizes hand-marked paper ballots, accessibility, security, transparency, and fiscal responsibility for Georgia's next uniform voting system.",
+   "tags": [
+    "elections",
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Habersham",
+    "Screven"
+   ],
+   "ex": "ATLANTA – The Joint Election Equipment Specifications and Standards Committee, co-chaired by State Representative Victor Anderson (R-Cornelia) and State Senator Max Burns (R-Sylvania) today released its final committee report.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Free tickets will be available Dec. 29 for Gov.-elect Bottoms’ swearing-in at State Farm Arena",
+   "u": "https://roughdraftatlanta.com/2026/12/23/free-tickets-georgia-governor-inauguration/",
+   "s": "Reporter Newspapers",
+   "d": "2026-12-23",
+   "sum": "Free tickets for Gov.-elect Keisha Lance Bottoms’ swearing-in on Jan. 12 at State Farm Arena will be available starting Dec. 29 at 10 a.m. through Ticketmaster.com. Tickets are limited to two per party and are non-transferable.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Cobb",
+    "Whitfield",
+    "Houston",
+    "Peach"
+   ],
+   "sw": 1,
+   "ex": "Today, the Georgia’s Promise inaugural committee announced how Georgians can obtain free tickets to witness Gov.-elect Keisha Lance Bottoms’ swearing in as Georgia’s 84th governor on Tuesday, Jan. 12, at 11 a.m.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Whitfield commissioners to consider $4.75 million in property purchases",
+   "u": "https://daltoncitizen.com/2026/12/23/whitfield-commissioners-to-consider-4-75-million-in-property-purchases/",
+   "s": "daltoncitizen.com",
+   "d": "2026-12-23",
+   "sum": "The Whitfield County Board of Commissioners will consider purchasing two commercial properties for $4.75 million during a meeting on Monday. The properties include the Wells Fargo building for $4.25 million and a commercial property at 112 McFalls St. for $500,000.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Whitfield"
+   ],
+   "ex": "The Whitfield County Board of Commissioners will consider the purchase of two commercial properties totaling $4.75 million during a called meeting at noon Monday, including the downtown Dalton building that",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "FBI failed to track some searches of Americans’ data under contentious surveillance program, court says",
+   "u": "https://www.govexec.com/technology/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417981/",
+   "s": "Government Executive",
+   "d": "2026-12-23",
+   "sum": "A newly declassified court opinion stated that FBI filtering tools enabled personnel to perform additional searches under Section 702 of FISA without required privacy safeguards. The court found the FBI failed to track some searches of Americans’ data under the contentious surveillance program.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "A newly declassified court opinion revealed that FBI filtering tools allowed personnel to conduct additional searches under Section 702 of FISA without triggering required privacy safeguards.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Local legislators preparing for January legislative session",
+   "u": "https://valdostadailytimes.com/2026/12/23/local-legislators-preparing-for-january-legislative-session/",
+   "s": "The Valdosta Daily Times",
+   "d": "2026-12-23",
+   "sum": "Georgia's local legislators, including first-time representative Elsie Napier of House District 177, are preparing for the 2027 legislative session. Napier aims to expand healthcare and childcare for working families, citing community needs and her background in public health and ministry.",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "As 2026 comes to an end and 2027’s legislative session grows closer, Georgia’s local legislators are preparing for the year ahead. Here is what Valdosta – and the state – can expect.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Department of Public Safety concludes Leslie PD investigation",
+   "u": "https://americustimesrecorder.com/2026/12/23/department-of-public-safety-concludes-leslie-pd-investigation/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-23",
+   "sum": "The Department of Public Safety concluded its investigation into the Leslie Police Department on Dec. 21. Leslie Police Chief Mike Allen stated the department was fully exonerated regarding allegations of illegally collecting citation revenue.",
+   "tags": [
+    "local",
+    "policing"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "Leslie Police Chief Mike Allen reported during the Dec. 21 city council meeting that the Department of Public Safety investigation into the Leslie Police Department was complete.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump confirms deal to sell Red Cross headquarters to his library",
+   "u": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+   "s": "CBS News",
+   "d": "2026-12-23",
+   "sum": "President Trump confirmed the federal government has signed an agreement to sell the Red Cross headquarters to his presidential library foundation. The deal involves the historic Red Cross headquarters.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "President Trump confirmed that the federal government has signed an agreement to sell the historic headquarters of the Red Cross to his own presidential library foundation.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
+   "u": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
+   "s": "CBS News",
+   "d": "2026-12-23",
+   "sum": "Rep. Raskin, the incoming House Judiciary Committee chairman, is preparing to investigate all forms of public corruption as Democrats prepare to take control of Congress in January. The announcement comes ahead of potential Democratic probes into MAGA insiders.",
+   "tags": [
+    "congress"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
+   "u": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
+   "s": "CBS News",
+   "d": "2026-12-23",
+   "sum": "President Trump signed the farm bill into law at Mar-a-Lago, thanking both Republicans and Democrats. The bill, the first since 2018, sets agriculture and nutrition policy for five years.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage. Jonah Kaplan reports.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "5 Dawson County roads to be paved or repaved in 2027 with state grant help",
+   "u": "https://www.dawsonnews.com/news/transportation/5-dawson-county-roads-to-be-paved-or-repaved-in-2027-with-state-grant-help/",
+   "s": "Dawson County News",
+   "d": "2026-12-23",
+   "sum": "Dawson County commissioners approved a request for five road sections to be paved or repaved in 2027 with state grant help. The projects are estimated to cost $926,000.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Dawson"
+   ],
+   "ex": "Five different roads are set to get fixes next year after Dawson County commissioners approved a request tied to an estimated $926,000 in projects.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump’s AI task force tells agencies to address risks with existing laws",
+   "u": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+   "s": "FedScoop",
+   "d": "2026-12-23",
+   "sum": "The Trump AI task force directed federal agencies to use existing laws to address AI risks. The task force identified existing statutes for enforcement actions related to AI systems across the government.",
+   "tags": [
+    "white house"
+   ],
+   "also": [
+    {
+     "s": "Government Executive",
+     "u": "https://www.govexec.com/technology/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417964/",
+     "auto": 1
+    }
+   ],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Judge pauses Trump administration's plan to deport Somali refugees",
+   "u": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
+   "s": "CBS News",
+   "d": "2026-12-23",
+   "sum": "A federal judge paused the Trump administration's plan to deport Somali refugees. The ruling, granted by U.S. District Judge Myong Joun, temporarily blocked the policy through Jan. 8.",
+   "tags": [
+    "white house",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Tickets to Governor-elect Keisha Lance Bottoms’ inauguration available Dec. 29, first-come, first served",
+   "u": "https://ocgnews.com/tickets-to-governor-elect-keisha-lance-bottoms-inauguration-available-dec-29-first-come-first-served/",
+   "s": "ocgnews.com",
+   "d": "2026-12-23",
+   "sum": "Tickets to Governor-elect Keisha Lance Bottoms’ inauguration are available Dec. 29 at 10 a.m. via Ticketmaster.com. The event will take place at State Farm Arena in Atlanta on Jan. 12, 2027, with a limit of two tickets per party.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "ATLANTA—Tickets to Georgia Governor-elect Keisha Lance Bottoms’ inauguration will be available on Tuesday, Dec. 29, at 10 a.m.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "How 2028 hopefuls are laying the groundwork for White House bids",
+   "u": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/",
+   "s": "CBS News",
+   "d": "2026-12-23",
+   "sum": "Potential presidential candidates are traveling to key states, hiring staff, and building relationships ahead of the 2028 cycle. The story highlights their efforts to lay groundwork for White House bids.",
+   "tags": [
+    "white house",
+    "elections"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump says U.S., China agreed to 6-month extension of trade truce",
+   "u": "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension/",
+   "s": "CBS News",
+   "d": "2026-12-23",
+   "sum": "President Trump announced that the U.S. and China agreed to a 6-month extension of their trade truce. The extension aims to avoid further escalation, including tariffs.",
+   "tags": [
+    "white house",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "President Trump said the extension would allow both sides to avoid \"further escalation — that means tariffs.\"",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Called meetings to focus on Norman Park budgets",
+   "u": "https://moultrieobserver.com/2026/12/23/called-meetings-to-focus-on-norman-park-budgets/",
+   "s": "The Moultrie Observer",
+   "d": "2026-12-23",
+   "sum": "The Norman Park city council will hold a meeting on December 28 at 6 p.m. at Norman Park City Hall. The agenda includes budget amendments for 2026 and approval of proposed budgets for 2027.",
+   "tags": [
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Colquitt"
+   ],
+   "ex": "The city council of Norman Park will hold a called meeting at 6 p.m. Monday, Dec.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Stephens County Board of Commissioners signs EMS Contract with Wellstar Stephens Hospital",
+   "u": "https://wnegradio.com/stephens-county-board-of-commissioners-signs-ems-contract-with-wellstar-stephens-hospital/",
+   "s": "wnegradio.com",
+   "d": "2026-12-22",
+   "sum": "The Stephens County Board of Commissioners signed an EMS contract with Wellstar Stephens Hospital on December 22, 2026. The agreement transfers EMS operations from the Stephens County Hospital Authority to Wellstar, effective January 1, 2027.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Stephens"
+   ],
+   "ex": "The Stephens County Board of Commissioners held a special-called meeting on Tuesday, December 22, for one item on the agenda, a contract for EMS services, explains Stephens County Administrator Christian Hamilton. “The purpose of the meeting was to sign the EMS subcontract with Wellstar Stephens Incorporated that is th…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "New High School Music Program Designed for Students with Disabilities",
+   "u": "https://921wlhr.com/new-high-school-music-program-designed-for-students-with-disabilities/",
+   "s": "921wlhr.com",
+   "d": "2026-12-22",
+   "sum": "The Georgia Department of Education partnered with the Georgia Music Educators Association to pilot an inclusive music honor ensemble. The State Board of Education approved a $130,000 federal contract to provide adaptive music education for high school students with disabilities across Georgia.",
+   "tags": [
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "The Georgia Department of Education (GaDOE) is partnering with the Georgia Music Educators Association (GMEA) to pilot an inclusive music honor ensemble that will bring high school students with and without disabilities together to make music. The State Board of Education approved a $130,000 federally funded contract w…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Rep. Scott Hilton Appointed by Governor Brian Kemp to Serve on State Board of Education",
+   "u": "https://house-press.com/rep-scott-hilton-appointed-by-governor-brian-kemp-to-serve-on-state-board-of-education/",
+   "s": "house-press.com",
+   "d": "2026-12-22",
+   "sum": "Rep. Scott Hilton was appointed by Governor Brian Kemp to serve on the Georgia State Board of Education. The board oversees the Georgia Department of Education and establishes policies guiding public education in Georgia.",
+   "tags": [
+    "legislature",
+    "governor",
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Gwinnett",
+    "Fulton"
+   ],
+   "sw": 1,
+   "ex": "ATLANTA – State Representative Scott Hilton (R-Peachtree Corners), chairman of the House Information and Audits Committee, was recently appointed by Governor Brian P. Kemp to serve as the representative for Georgia’s Fourth Congressional District on the Georgia State Board of Education (SBOE).",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Effingham judge quashes Dillie’s state House election victory, reinstates Hitchens",
+   "u": "https://thecurrentga.org/2026/12/22/effingham-judge-quashes-dillies-state-house-election-victory-reinstates-hitchens/",
+   "s": "The Current",
+   "d": "2026-12-22",
+   "sum": "An Effingham County judge annulled David Dillie's state House election victory, reinstating Bill Hitchens as the representative for Georgia House District 161. The ruling followed a lawsuit alleging Dillie had voted in both Georgia and Nevada primaries, making him ineligible under state law.",
+   "tags": [
+    "elections",
+    "legislature",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Effingham"
+   ],
+   "ex": "An Effingham County Superior Court judge annulled Democrat David Dillie’s state House election victory and ordered Republican incumbent Bill Hitchens to be sworn in, following allegations that Dillie illegally voted in a Nevada primary.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "City council approves data center ordinance, discusses city business",
+   "u": "https://thepostsearchlight.com/2026/12/22/city-council-approves-data-center-ordinance-discusses-city-business/",
+   "s": "thepostsearchlight.com",
+   "d": "2026-12-22",
+   "sum": "The Bainbridge City Council approved a data center ordinance developed by a study committee, despite some members wanting to delay it. The council also considered alcohol licenses, street closures, and two MLK Day parades scheduled for January 18, 2027.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Decatur",
+    "Clayton"
+   ],
+   "ex": "The Bainbridge City Council approved the data center ordinance and considered several city business matters during its meeting last Tuesday evening, including alcohol licenses, street closures and mayoral appointments. The",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "More Georgians poised to gain Medicaid coverage, but feds deny request for extra funds",
+   "u": "https://georgiarecorder.com/2026/12/22/more-georgians-poised-to-gain-medicaid-coverage-but-feds-deny-request-for-extra-funds/",
+   "s": "Georgia Recorder",
+   "d": "2026-12-22",
+   "sum": "The federal government denied Georgia's request to increase the federal share of funding for the Pathways to Coverage Medicaid program. It will continue paying two-thirds of the program's expenses as it renews on Jan. 1.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "The federal government has denied Georgia’s request to increase the federal share of funding for Gov. Brian Kemp’s Pathways to Coverage Medicaid health insurance program for the working poor when it renews on Jan.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "School boards approve Unified Literacy Plans",
+   "u": "https://daltoncitizen.com/2026/12/22/school-boards-approve-unified-literacy-plans/",
+   "s": "daltoncitizen.com",
+   "d": "2026-12-22",
+   "sum": "Whitfield County and Dalton Boards of Education approved their Unified Literacy Plans during their final 2026 meetings on Dec. 7 and Dec. 14, respectively, as required by House Bill 119. The plans aim to connect reading efforts from birth to adulthood across all grade levels.",
+   "tags": [
+    "elections",
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Whitfield"
+   ],
+   "ex": "During the Whitfield County Board of Education’s and Dalton Board of Education’s final public meetings of 2026, each board unanimously voted to approve their respective district’s Unified Literacy Plan (ULP)",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "County adopts FY2027 budget: No citizens commented prior to unanimous vote on $75.62M General Fund budget",
+   "u": "https://daltoncitizen.com/2026/12/22/county-adopts-fy2027-budget-no-citizens-commented-prior-to-unanimous-vote-on-75-62m-general-fund-budget/",
+   "s": "daltoncitizen.com",
+   "d": "2026-12-22",
+   "sum": "Whitfield County Board of Commissioners voted 5-0 on Dec. 21 to adopt the FY2027 budget with $75.62 million in General Fund expenditures. No public comments were received prior to the vote, despite a required public hearing on Dec. 14.",
+   "tags": [
+    "elections",
+    "local",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Whitfield"
+   ],
+   "ex": "The Whitfield County Board of Commissioners voted 5-0 Monday, Dec. 21, to adopt the county’s FY2027 budget, which includes $75.62 million in General Fund expenditures and transfers to other funds.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "GOHS’ Southern Regional Traffic Enforcement Network holds December meeting in Tifton",
+   "u": "https://tiftongazette.com/2026/12/22/gohs-southern-regional-traffic-enforcement-network-holds-december-meeting-in-tifton/",
+   "s": "The Tifton Gazette",
+   "d": "2026-12-22",
+   "sum": "The Georgia Governor’s Office of Highway Safety’s (GOHS) Southern Regional Traffic Enforcement Network (SRTEN) hosted its last meeting of the year in the City of Tifton.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Tift",
+    "Lowndes",
+    "Cook"
+   ],
+   "ex": "The Georgia Governor’s Office of Highway Safety’s (GOHS) Southern Regional Traffic Enforcement Network (SRTEN) hosted its last meeting of the year in the City of Tifton.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "numbers 12, 159, 40 are not together in one sentence of the source"
+    ]
+   }
+  },
+  {
+   "t": "Shaw’s Vance Bell named to Georgia Trend’s Living Legends list",
+   "u": "https://daltoncitizen.com/2026/12/22/shaws-vance-bell-named-to-georgia-trends-living-legends-list/",
+   "s": "daltoncitizen.com",
+   "d": "2026-12-22",
+   "sum": "Vance Bell, Chairman and CEO of Shaw Industries, was named to Georgia Trend’s 2026 GEORGIA 500 Living Legends list on Dec. 11. He has spent nearly five decades with Shaw, emphasizing operational efficiency and customer service.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Shaw Industries Chairman and CEO Vance Bell has been named to Georgia Trend magazine’s 2026 GEORGIA 500 list of Living Legends, the company announced Dec. 11.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "New DA takes oath of office",
+   "u": "https://douglasnow.com/new-da-takes-oath-of-office/",
+   "s": "DouglasNow",
+   "d": "2026-12-22",
+   "sum": "Ian Sansot was sworn in as Waycross Circuit District Attorney by Superior Court Judge Marilyn P. Bennett following his appointment by Gov. Brian Kemp. He has served as a prosecutor in the circuit for over 14 years and was appointed Chief Assistant District Attorney in 2025.",
+   "tags": [
+    "governor",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Coffee"
+   ],
+   "sw": 1,
+   "ex": "Following his appointment by Gov. Brian Kemp, Ian Sansot has been sworn in as new Waycross Circuit District Attorney by Superior Court Judge Marilyn P.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Lawsuit seeks to block EEOC final rule overhauling how federal workers file discrimination complaints",
+   "u": "https://www.govexec.com/management/2026/12/lawsuit-block-eeoc-final-rule-federal-workers-file-discrimination-complaints/417968/",
+   "s": "Government Executive",
+   "d": "2026-12-22",
+   "sum": "Plaintiffs warn that federal employees must “tread a long and winding road” under the final rule to have their cases heard by an administrative judge.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Plaintiffs warn that federal employees must “tread a long and winding road” under the final rule to have their cases heard by an administrative judge.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: filed, eeoc's, changes, they, argue, forces"
+    ]
+   }
+  },
+  {
+   "t": "Trump to sign first farm bill since 2018",
+   "u": "https://www.cbsnews.com/news/trump-farm-bill-2026/",
+   "s": "CBS News",
+   "d": "2026-12-22",
+   "sum": "Trump signed the first farm bill in eight years on Friday after Congress passed it following a long battle over nutrition assistance and conservation policy. The bill marks the first farm legislation since 2018.",
+   "tags": [
+    "congress",
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Congress on Friday passed a farm bill for the first time in eight years after a long battle over nutrition assistance and conservation policy.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Chamber’s Pre-Legislative Coffee is Thursday, Jan. 7th",
+   "u": "https://wnegradio.com/chambers-pre-legislative-coffee-is-thursday-jan-7th/",
+   "s": "wnegradio.com",
+   "d": "2026-12-22",
+   "sum": "By Visit Toccoa Join the Toccoa-Stephens County Chamber of Commerce for its Pre-Legislative Coffee on Thursday, January 7th!",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Stephens",
+    "Jackson"
+   ],
+   "ex": "By Visit Toccoa Join the Toccoa-Stephens County Chamber of Commerce for its Pre-Legislative Coffee on Thursday, January 7th!",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: hosting, event, part, chamber's, schedule, invites"
+    ]
+   }
+  },
+  {
+   "t": "Congress Passes Funding to Help Protect Against SNAP Theft",
+   "u": "https://www.propublica.org/article/congress-funding-snap-benefits-theft",
+   "s": "ProPublica",
+   "d": "2026-12-22",
+   "sum": "Congress passed funding to help protect against SNAP theft. The funding was included in a legislative action by Congress.",
+   "tags": [
+    "congress",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.",
+   "u": "https://www.propublica.org/article/hegseth-civilian-casualties-chmr-program-explained",
+   "s": "ProPublica",
+   "d": "2026-12-22",
+   "sum": "Defense Secretary Pete Hegseth eliminated the CHMR program in 2025, cutting staff and funding, despite commanders' desire to preserve it. U.S. military strikes have killed hundreds of civilians in Iran and Yemen since then, prompting congressional criticism and impeachment efforts.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The post Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+   "u": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+   "s": "ProPublica",
+   "d": "2026-12-22",
+   "sum": "",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "numbers $45, $80 are not together in one sentence of the source"
+    ]
+   }
+  },
+  {
+   "t": "Gwinnett updating its solid waste management plan; local leaders call for bold action for years to come",
+   "u": "https://saportareport.com/gwinnett-updating-its-solid-waste-management-plan-local-leaders-call-for-bold-action-for-years-to-come/sections/reports/mark-lannaman/",
+   "s": "SaportaReport",
+   "d": "2026-12-21",
+   "sum": "Gwinnett County is updating its Solid Waste Management Plan for the first time since 2008, with planning underway since the summer prior. The Sustainability Commission reviewed updates and public comments including recycling, organics disposal, and partnerships for waste reduction.",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Gwinnett"
+   ],
+   "sw": 1,
+   "ex": "Gwinnett County is updating the Solid Waste Management Plan for the first time since 2008. Previous amendments to the 2008 plan were made in 2018 and 2022, but no substantial update came to pass, in part due to 2011’s Georgia General Assembly passing SB 157, which removed the requirement for state enforcement of such p…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Rep. Steven Sainz Announces $2 Million Broadband Investment to Expand Fiber Internet Access in Northern Camden County, Highlights CB Yadav’s Appointment to GTA Board",
+   "u": "https://house-press.com/rep-steven-sainz-announces-2-million-broadband-investment-to-expand-fiber-internet-access-in-northern-camden-county-highlights-cb-yadavs-appointment-to-gta-board/",
+   "s": "house-press.com",
+   "d": "2026-12-21",
+   "sum": "Rep. Steven Sainz announced a $2 million BEAD investment to expand fiber internet to 592 unserved locations in northern Camden County. Governor Kemp appointed CB Yadav, a constituent, to the Georgia Technology Authority Board.",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Camden"
+   ],
+   "ex": "ATLANTA – State Representative Steven Sainz (R-St Marys), chairman of the House Interstate Cooperation Committee, today announced a $2 million Broadband Equity, Access and Deployment (BEAD) investment to expand fiber-optic internet access to 592 currently unserved and underserved locations in northern Camden County. Re…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "EDITORIAL: Rep. Kim Schofield: Our Hair, Our Health, Our Humanity: Why Georgia Must Pass the CROWN Act Now",
+   "u": "https://house-press.com/editorial-rep-kim-schofield-our-hair-our-health-our-humanity-why-georgia-must-pass-the-crown-act-now/",
+   "s": "house-press.com",
+   "d": "2026-12-21",
+   "sum": "Rep. Kim Schofield (D-Atlanta) introduced House Bill 135 in the 2025–2026 legislative session to prohibit race-based hair discrimination in Georgia. The bill aims to address health and employment issues stemming from Eurocentric beauty standards.",
+   "tags": [
+    "legislature",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "By State Representative Kim Schofield (D-Atlanta) (668 words) No Georgian should have to choose between their cultural identity, their health and their ability to earn a living. Yet, for generations, Black women, men and children have been subjected to social standards that judge their intelligence, competence and prof…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Bottoms reaffirms pledge to pause data centers as Georgia advocates press for action",
+   "u": "https://georgiarecorder.com/2026/12/21/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/",
+   "s": "Georgia Recorder",
+   "d": "2026-12-21",
+   "sum": "Georgia lawmakers will meet next month amid pressure to limit data center expansion. Gov.-elect Keisha Lance Bottoms did not mention her campaign pledge to pause new data center construction in her speech to legislators.",
+   "tags": [
+    "elections",
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "Georgia lawmakers convening next month face mounting pressure to rein in the rapid expansion of energy-hungry data centers. While Gov.-elect Keisha Lance Bottoms campaigned heavily on enacting a statewide pause on new data center construction, she omitted the campaign promise from her high-profile speech at a gathering…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Rep. Matthew Gambill Receives Inaugural Speaker David Ralston Legislative Champion Award from the American Addiction Recovery Association",
+   "u": "https://house-press.com/rep-matthew-gambill-receives-inaugural-speaker-david-ralston-legislative-champion-award-from-the-american-addiction-recovery-association/",
+   "s": "house-press.com",
+   "d": "2026-12-21",
+   "sum": "Rep. Matthew Gambill received the inaugural Speaker David Ralston Legislative Champion Award from the American Addiction Recovery Association in Atlanta. He co-chairs the Georgia General Assembly Working Group on Addiction and Recovery and has advanced dozens of laws and secured millions of dollars for addiction support programs.",
+   "tags": [
+    "legislature",
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Bartow"
+   ],
+   "ex": "ATLANTA – State Representative Matthew Gambill (R-Cartersville), who currently serves as a Governor’s Floor Leader, recently received the inaugural Speaker David Ralston Legislative Champion Award from the American Addiction Recovery Association (AARA).",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Family planning grants under Title X can’t hinge on Trump administration priorities, judge rules",
+   "u": "https://stateline.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-administration-priorities-judge-rules/",
+   "s": "Stateline",
+   "d": "2026-12-21",
+   "sum": "A federal judge in Maryland ruled that changes to Title X family planning grants are unlawful and cannot proceed in the 2027 funding cycle. New York state officials and 20 others sued the U.S. Department of Health and Human Services in August.",
+   "tags": [
+    "white house",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "A federal judge in Maryland ruled Monday that drafted changes to the Title X family planning grant program are unlawful and cannot move forward in the 2027 funding cycle, weeks before the Jan. 11 application deadline.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump admin proposes childcare subsidies for married stay-at-home parents",
+   "u": "https://stateline.org/2026/12/21/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/",
+   "s": "Stateline",
+   "d": "2026-12-21",
+   "sum": "The Trump administration proposed using federal childcare funds to subsidize married stay-at-home parents caring for their own children. The rule, announced by the Department of Health and Human Services, would also cut some immigrant families from childcare benefits.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "States could use federal childcare dollars to pay married stay-at-home parents to care for their own children under a proposal announced Monday by the Trump administration. The proposed rule, announced by the U.S.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "CHRIS DENSON: The Medicaid expansion questions nobody is asking",
+   "u": "https://tiftongazette.com/2026/12/21/chris-denson-the-medicaid-expansion-questions-nobody-is-asking/",
+   "s": "The Tifton Gazette",
+   "d": "2026-12-21",
+   "sum": "The Tifton Gazette reports that Medicaid expansion discussions have intensified in Georgia following the November election, with advocates focusing on coverage gains and costs. A recent analysis estimates 312,000 Georgians would switch from private insurance to Medicaid, though state counts vary.",
+   "tags": [
+    "elections"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "The political discourse on Medicaid expansion has only intensified in the weeks since the November election that swept in Gov.-elect Keisha Lance Bottoms and a new majority in the state House.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Colquitt County Board of Education members sworn in for new terms",
+   "u": "https://moultrieobserver.com/2026/12/21/colquitt-county-board-of-education-members-sworn-in-for-new-terms/",
+   "s": "The Moultrie Observer",
+   "d": "2026-12-21",
+   "sum": "Three Colquitt County Board of Education members were sworn in: Darren Hembree (District 5) and Hayden Willis (District 4) for second terms, and Clovis King (District 1) for her first term. King, a retired educator with 33 years of teaching experience, succeeds Trudie M. Hill.",
+   "tags": [
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Colquitt"
+   ],
+   "ex": "MOULTRIE — Three members of the Colquitt County Board of Education took the oath of office during a recent swearing-in ceremony. Returning members Darren Hembree (District 5) and Hayden Willis",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Senate leaves Trump’s pick for national cyber director unconfirmed",
+   "u": "https://www.govexec.com/technology/2026/12/senate-leaves-national-cyber-director-unconfirmed/417938/",
+   "s": "Government Executive",
+   "d": "2026-12-21",
+   "sum": "Senate adjourned Sunday without confirming Kirsten Davies as National Cyber Director. The role remains unconfirmed as AI-driven cyber attacks continue.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Senators adjourned early Sunday without confirming Kirsten Davies to the National Cyber Director role. Confirmation next year may be trickier.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Senate confirms Gary Shatswell as VA CIO",
+   "u": "https://fedscoop.com/gary-shatswell-va-cio-senate-confirmed/",
+   "s": "FedScoop",
+   "d": "2026-12-21",
+   "sum": "While his nomination spent much of 2026 stalled in the Senate, Shatswell has been advising VA Secretary Doug Collins since last December.",
+   "tags": [
+    "congress"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "While his nomination spent much of 2026 stalled in the Senate, Shatswell has been advising VA Secretary Doug Collins since last December.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "number 2025. not in the source"
+    ]
+   }
+  },
+  {
+   "t": "HHS claims over $42 billion in fiscal 2025 Medicare savings",
+   "u": "https://www.govexec.com/technology/2026/12/hhs-claims-over-42-billion-fiscal-2025-medicare-savings/417941/",
+   "s": "Government Executive",
+   "d": "2026-12-21",
+   "sum": "The HHS claims to save over $42 billion in fiscal 2025 Medicare savings. The department is using artificial intelligence and technology to prevent federal health care program fraud.",
+   "tags": [
+    "agencies",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The department is seeking to prevent federal health care program fraud with the help of artificial intelligence and technology.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Senate declines to confirm EEOC nominee who wouldn’t answer queries on pregnancy protections",
+   "u": "https://stateline.org/2026/12/21/senate-declines-to-confirm-eeoc-nominee-who-wouldnt-answer-queries-on-pregnancy-protections/",
+   "s": "Stateline",
+   "d": "2026-12-21",
+   "sum": "The U.S. Senate declined on Sunday to confirm President Donald Trump’s controversial nominee to serve on the U.S.",
+   "tags": [
+    "congress",
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The U.S. Senate declined on Sunday to confirm President Donald Trump’s controversial nominee to serve on the U.S.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: zandi's, nomination, doj, employee, faced, refusal"
+    ]
+   }
+  },
+  {
+   "t": "US Senate clears 5-year farm bill with delay to SNAP funding changes",
+   "u": "https://valdostadailytimes.com/2026/12/21/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/",
+   "s": "The Valdosta Daily Times",
+   "d": "2026-12-21",
+   "sum": "The U.S. Senate passed a five-year farm bill with bipartisan support, delaying changes to SNAP funding for two years. The bill includes ethanol sales, labeling requirements, and was supported by various groups, with nine Republicans voting against it.",
+   "tags": [
+    "congress",
+    "white house",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The U.S. Senate sent a five-year farm bill to President Donald Trump’s desk Friday morning.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Cordele Commission hears updates on grant compliance",
+   "u": "https://cordeledispatch.com/2026/12/21/cordele-commission-hears-updates-on-grant-compliance/",
+   "s": "Cordele Dispatch",
+   "d": "2026-12-21",
+   "sum": "The Cordele Commission heard updates on grant compliance on Dec. 15. Interim City Manager David Wade stated the 2025 LMIG is compliant, and the 2026 LMIG has been submitted and is compliant.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Crisp"
+   ],
+   "ex": "The Cordele Commission heard updates on its grant compliance on Dec. 15.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Cordele Commission discusses disannexation request",
+   "u": "https://cordeledispatch.com/2026/12/21/cordele-commission-discusses-disannexation-request/",
+   "s": "Cordele Dispatch",
+   "d": "2026-12-21",
+   "sum": "The Cordele Commission discussed a disannexation request on Dec. 15 from homeowners of four houses in a subdivision off Well’s Lake. City Attorney Tommy Coleman cited a law requiring city approval unless disannexation would be detrimental to residents or the remaining area.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Crisp",
+    "Clayton"
+   ],
+   "ex": "The Cordele Commission discussed a disannexation request on Dec. 15.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Ossoff calls on RFK Jr. to fill empty CDC roles, citing record high measles cases",
+   "u": "https://georgiarecorder.com/2026/12/21/ossoff-calls-on-rfk-jr-to-fill-empty-cdc-roles-citing-record-high-measles-cases/",
+   "s": "Georgia Recorder",
+   "d": "2026-12-21",
+   "sum": "Sen. Jon Ossoff urged Health Secretary Robert F. Kennedy, Jr. to fill vacant CDC roles and reinstate fired employees. He cited record high measles cases as a reason for his call.",
+   "tags": [
+    "congress",
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "U.S. Sen.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "AGENDA: Chickamauga City Council Regular Meeting 12/21/2026",
+   "u": "https://www.discoverwalker.com/government-meetings/agenda-chickamauga-city-council-regular-meeting-12-21-2026/",
+   "s": "discoverwalker.com",
+   "d": "2026-12-20",
+   "sum": "On December 21, 2026, the Chickamauga City Council met in Chickamauga, Georgia, to approve the 2027 operating and capital budgets and an amended 2026 budget, along with a $35,000 resolution for the Holland Watson Veterans Park project. The meeting included public comments, budget presentations, and recognition of service.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Walker"
+   ],
+   "ex": "Meeting of the Mayor and Council December 21, 2026 @ 6:00 PM 1817 Lee Clarkson Rd. Chickamauga, Georgia 30707 Mayor & Council Mayor: Evitte Parrish Council Member: Lee Miller Council Member: Rhonda Jacks Council Member: David Jones Council Member: Matthew Nave Council Member: Kevin McElhaney",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Chickamauga City Council to Consider 2027 Budget and Electric Rate Adjustments Monday",
+   "u": "https://www.discoverwalker.com/local/chickamauga-city-council-to-consider-2027-budget-and-electric-rate-adjustments-monday/",
+   "s": "discoverwalker.com",
+   "d": "2026-12-20",
+   "sum": "The Chickamauga City Council will meet on December 21 at 6 p.m. to discuss the 2027 budget, electric rate adjustments, and other city business. The council will consider a $35,000 project at Holland Watson Veterans Park and ratify an insurance deductible payment related to an EEOC charge.",
+   "tags": [
+    "local",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Walker"
+   ],
+   "ex": "The Chickamauga Mayor and City Council will meet Monday, December 21, at 6 p.m. to discuss the city’s finances, proposed electric rate adjustments and several other items of city business.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "All four defendants in Pearson, Atkinson County fraud scheme enter not guilty pleas",
+   "u": "https://douglasnow.com/all-four-defendants-in-pearson-atkinson-county-fraud-scheme-enter-not-guilty-pleas/",
+   "s": "DouglasNow",
+   "d": "2026-12-19",
+   "sum": "Four defendants in a fraud scheme involving the City of Pearson and Atkinson County entered not guilty pleas in federal court. The indictment alleges the defendants defrauded the city and county of over $650,000 from 2018 to 2026.",
+   "tags": [
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Atkinson",
+    "Coffee"
+   ],
+   "ex": "Four defendants indicted in a scheme to defraud the city of Pearson and Atkinson County have entered not guilty pleas, according to documents filed in federal court earlier this week. Former Pearson mayor Robert Johnson, former Pearson city clerk Patricia Ballard, former Pearson Public Works supervisor Rodney Minor, an…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Effingham Superior Court hears another challenge to Dillie’s candidacy",
+   "u": "https://thecurrentga.org/2026/12/19/effingham-superior-court-hears-another-challenge-to-dillies-candidacy/",
+   "s": "The Current",
+   "d": "2026-12-19",
+   "sum": "A Superior Court in Effingham County heard arguments Friday in a lawsuit challenging state Rep-elect David Dillie's candidacy, alleging he forfeited Georgia residency by voting in Nevada. The lawsuit, brought by Holly Kesler, seeks to replace Dillie with Republican Bill Hitchens, whom he defeated by 818 votes in midterms.",
+   "tags": [
+    "elections",
+    "legislature",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Effingham",
+    "Chatham"
+   ],
+   "ex": "A Georgia Superior Court judge heard arguments in a lawsuit seeking to disqualify Democratic state Representative-elect David Dillie due to allegations of voting in Nevada, a decision that could strip Democrats of their narrow majority in the state House when it convenes next month.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Liberty County planners propose data center ordinance",
+   "u": "https://thecurrentga.org/2026/12/19/liberty-county-planners-propose-data-center-ordinance/",
+   "s": "The Current",
+   "d": "2026-12-19",
+   "sum": "The Liberty Consolidated Planning Commission approved a data center ordinance, which will be reviewed by eight local governments in Liberty County for public hearings and voting. The ordinance includes requirements like 300-foot buffers and closed-loop cooling systems, with public hearings expected in February and an effective date of March 1.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Liberty"
+   ],
+   "ex": "The Liberty Consolidated Planning Commission has approved proposed comprehensive zoning standards for data centers, which now move to eight local governments within Liberty County for individual review and potential adoption.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Officials moving forward with multi-million dollar bond resolution",
+   "u": "https://unionrecorder.com/2026/12/19/officials-moving-forward-with-multi-million-dollar-bond-resolution/",
+   "s": "unionrecorder.com",
+   "d": "2026-12-19",
+   "sum": "Baldwin County commissioners ratified a bond resolution to sell and lease back the county government complex and courthouse to the Public Facilities Authority. The bond would have a maximum principal of $29 million, with annual interest payments starting March 1, 2027.",
+   "tags": [
+    "elections",
+    "local",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Baldwin"
+   ],
+   "ex": "The Baldwin County Board of Commissioners unanimously voted in favor of ratifying the bond resolution adopted Dec. 1 by members of the Public Facilities Authority of the city of Milledgeville and Baldwin County.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Andersonville wreath-laying ceremony remembers those who sacrificed before Christmas",
+   "u": "https://americustimesrecorder.com/2026/12/19/andersonville-wreath-laying-ceremony-remembers-those-who-sacrificed-before-christmas/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-19",
+   "sum": "A wreath-laying ceremony was held in Andersonville National Cemetery honoring the more than 21,000 men and women laid to rest at the site who served their country. Acting Superintendent Randal",
+   "tags": [
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "A wreath-laying ceremony was held in Andersonville National Cemetery honoring the more than 21,000 men and women laid to rest at the site who served their country. Acting Superintendent Randal",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "numbers 1478, 21500 are not together in one sentence of the source"
+    ]
+   }
+  },
+  {
+   "t": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
+   "u": "https://thecurrentga.org/2026/12/19/georgia-will-have-to-change-makeup-of-election-boards-after-state-supreme-court-ruling/",
+   "s": "The Current",
+   "d": "2026-12-19",
+   "sum": "Georgia's state Supreme Court ruled that the method of appointing election board members is unconstitutional, requiring restructuring. The ruling, issued Thursday, states that appointing members from party nominations is an unconstitutional delegation of power to private parties.",
+   "tags": [
+    "elections",
+    "legislature",
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Fulton"
+   ],
+   "fed": 1,
+   "ex": "The Georgia Supreme Court ruled that the method used to appoint certain members to county election boards is unconstitutional, necessitating legislative action to restructure these bodies.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Election deniers scramble to keep hold over Georgia’s election board before Democrats take office",
+   "u": "https://thecurrentga.org/2026/12/19/election-deniers-scramble-to-keep-hold-over-georgias-election-board-before-democrats-take-office/",
+   "s": "The Current",
+   "d": "2026-12-19",
+   "sum": "Election deniers, aligned with the Election Integrity Network, pushed new bylaws to entrench control over Georgia's election board before Democrats take office in 2027. The proposal, rescheduled to January 6, 2027, includes restrictions on firing staffers and expanded investigative powers.",
+   "tags": [
+    "elections"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Fulton"
+   ],
+   "ex": "Conservative activists aligned with the Election Integrity Network are attempting to pass new bylaws to maintain control of Georgia’s State Election Board following the 2026 midterms.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Americus City Council approves TAN and votes to continue budget",
+   "u": "https://americustimesrecorder.com/2026/12/19/americus-city-council-approves-tan-and-votes-to-continue-budget/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-19",
+   "sum": "The Americus City Council unanimously approved continuing the 2026 budget through Feb. 28, 2027, unless a 2027 budget is approved earlier. They also approved a $2 million Tax Anticipation Notice (TAN) to provide short-term funding.",
+   "tags": [
+    "elections",
+    "local",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "The Americus City Council voted to continue using the 2026 budget through Feb. 28, 2027, unless a 2027 budget is approved before then.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Honorary Council Member Teresa Stewart receives key to the city",
+   "u": "https://americustimesrecorder.com/2026/12/19/honorary-council-member-teresa-stewart-receives-key-to-the-city/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-19",
+   "sum": "On December 17, Teresa Stewart was presented with a key to the city by the Americus City Council. Council Member Terence Clemons selected her as the December honorary Council Member, highlighting her community service and support for breast cancer survivors through the Powerhouse Automotive Group.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "Honorary Council Member Teresa Stewart was presented with a key to the city during the Dec. 17 meeting of the Americus City Council.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Frustration over cuts to autism treatment intensifies ahead of Georgia’s 2027 legislative session",
+   "u": "https://georgiarecorder.com/2026/12/18/frustration-over-cuts-to-autism-treatment-intensifies-ahead-of-georgias-2027-legislative-session/",
+   "s": "Georgia Recorder",
+   "d": "2026-12-18",
+   "sum": "Georgia lawmakers let loose Thursday in their comments on the state Medicaid system’s breakdown in funding a critical but expensive therapy for children with autism. The disruption in funding has especially hit foster children, whose Georgia Medicaid funding for the therapy was cut sharply this fall by the insurance co…",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "Georgia lawmakers let loose Thursday in their comments on the state Medicaid system’s breakdown in funding a critical but expensive therapy for children with autism. The disruption in funding has especially hit foster children, whose Georgia Medicaid funding for the therapy was cut sharply this fall by the insurance co…",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "number 2023. not in the source"
+    ]
+   }
+  },
+  {
+   "t": "Georgia Supreme Court sides with Fulton County in election board dispute with GOP",
+   "u": "https://capitol-beat.org/2026/12/georgia-supreme-court-sides-with-fulton-county-in-election-board-dispute-with-gop/",
+   "s": "capitol-beat.org",
+   "d": "2026-12-18",
+   "sum": "The Georgia Supreme Court ruled that Fulton County's law allowing political parties to nominate election board members violates the state constitution. The court sided with the county commission, which rejected two Republican nominees in May 2025 over concerns about their past actions.",
+   "tags": [
+    "elections",
+    "local",
+    "courts"
+   ],
+   "also": [
+    {
+     "s": "The Current",
+     "u": "https://thecurrentga.org/2026/12/18/georgia-supreme-court-voids-fulton-county-law-requiring-partisan-appointments/",
+     "auto": 1
+    }
+   ],
+   "auto": 1,
+   "co": [
+    "Fulton"
+   ],
+   "fed": 1,
+   "ex": "ATLANTA — Fulton County’s law requiring commissioners to appoint political party nominees to the local election board conflicts with the state constitution, according to the Georgia Supreme Court, in a unanimous ruling that sided with county commissioners. The 37-year-old law, amended in 2019, “is an unconstitutional d…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Rep. Lisa Campbell Congratulates Mary Miller for Receiving Yellow Rose Nikki T. Randall Servant Leader Award",
+   "u": "https://house-press.com/rep-lisa-campbell-congratulates-mary-miller-for-receiving-yellow-rose-nikki-t-randall-servant-leader-award/",
+   "s": "house-press.com",
+   "d": "2026-12-18",
+   "sum": "Rep. Lisa Campbell congratulated Mary Miller for receiving the Yellow Rose Nikki T. Randall Servant Leader Award in Atlanta. Miller, a librarian with 35 years of service, was recognized for her community work, including leading the Social Justice Leadership Team and supporting asylum seekers.",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Cobb",
+    "Bartow"
+   ],
+   "ex": "ATLANTA – State Representative Lisa Campbell (D-Kennesaw) congratulates Mary Miller for receiving the Yellow Rose Nikki T. Randall Servant Leadership Award, presented by the Georgia Women’s Legislative Caucus in recognition of her commitment to serving others and strengthening her community.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "College Park councilman fined, Clayton chair faces campaign finance charges",
+   "u": "https://saportareport.com/college-park-councilman-fined-clayton-chair-faces-campaign-finance-charges/columnists/adrianne-murchison/",
+   "s": "SaportaReport",
+   "d": "2026-12-18",
+   "sum": "College Park Councilman Joe Carn agreed to pay $4,500 in penalties and fees for campaign finance violations. Clayton County Commission Chairwoman Dr. Alieka Anderson-Henry faces 19 campaign finance violations, including failing to report $53,000 in donations.",
+   "tags": [
+    "elections",
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Rabun",
+    "Clayton",
+    "Fulton"
+   ],
+   "ex": "Two South Metro Atlanta elected officials faced unrelated actions by the State Ethics Commission on Monday over violations and alleged violations of state campaign finance laws. College Park Councilman Joe Carn agreed to pay $4,500 in penalties and fees.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "North Georgia lawmaker fined after blaming AI tool for errors on campaign finance filings",
+   "u": "https://thecurrentga.org/2026/12/18/north-georgia-lawmaker-fined-after-blaming-ai-tool-for-errors-on-campaign-finance-filings/",
+   "s": "The Current",
+   "d": "2026-12-18",
+   "sum": "State Rep. Mitchell Horner was fined $2,500 by the State Ethics Commission in December 2026 for campaign finance violations linked to errors from an AI tool. The violations included unreported contributions and incomplete reporting of expenditures.",
+   "tags": [
+    "elections",
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Catoosa"
+   ],
+   "ex": "The Georgia State Ethics Commission fined State Rep. Mitchell Horner $2,500 for campaign finance violations involving unreported contributions and expenditure errors, some of which the lawmaker attributed to the use of artificial intelligence tools.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Rep. Mike Cameron Highlights State Surplus Investments, Tax Relief for Georgians",
+   "u": "https://house-press.com/rep-mike-cameron-highlights-state-surplus-investments-tax-relief-for-georgians/",
+   "s": "house-press.com",
+   "d": "2026-12-18",
+   "sum": "Rep. Mike Cameron (R-Rossville) highlighted Georgia's use of state surplus funds for investments and tax relief following a Joint Appropriations Committee meeting on December 17, 2026. The meeting reviewed $4.5 billion in one-time investments from HB 973 and $1.4 billion in tax relief from HB 1000, including refund checks for taxpayers.",
+   "tags": [
+    "legislature",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Walker"
+   ],
+   "ex": "ATLANTA—State Representative Mike Cameron (R-Rossville) highlights Georgia’s use of state surplus funds for investments and tax relief for Georgians following the Joint Appropriations Committee meeting on Thursday, December 17, 2026. Rep.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Medicaid funding cuts halt autism therapy for Georgia foster children",
+   "u": "https://thecurrentga.org/2026/12/18/medicaid-funding-cuts-halt-autism-therapy-for-georgia-foster-children/",
+   "s": "The Current",
+   "d": "2026-12-18",
+   "sum": "Georgia lawmakers held a hearing to address the breakdown of Medicaid funding for applied behavior analysis therapy, which has left many foster children without essential services following significant rate cuts by insurance providers.",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Cobb"
+   ],
+   "ex": "Georgia lawmakers held a hearing to address the breakdown of Medicaid funding for applied behavior analysis therapy, which has left many foster children without essential services following significant rate cuts by insurance providers.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: criticized, affecting, reduced, payments, leading, disrupted"
+    ]
+   }
+  },
+  {
+   "t": "2 years of upheaval have created an opening for civil service reform. Good government experts are urging Congress not to waste it",
+   "u": "https://www.govexec.com/management/2026/12/2-years-upheaval-have-created-opening-civil-service-reform-good-government-experts-are-urging-congress-not-waste-it/417895/",
+   "s": "Government Executive",
+   "d": "2026-12-18",
+   "sum": "Across recent webinars and reports, former agency HR leaders and public administration experts have laid out recommendations for overhauling the federal government’s decades-old job classification and pay system.",
+   "tags": [
+    "congress"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Across recent webinars and reports, former agency HR leaders and public administration experts have laid out recommendations for overhauling the federal government’s decades-old job classification and pay system.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: held, released, place, decades., they, calling"
+    ]
+   }
+  },
+  {
+   "t": "Dalton Public Schools officials provide updates on middle school transition project",
+   "u": "https://daltoncitizen.com/2026/12/18/dalton-public-schools-officials-provide-updates-on-middle-school-transition-project/",
+   "s": "daltoncitizen.com",
+   "d": "2026-12-18",
+   "sum": "Dalton Public Schools officials provided updates on the transition to two middle schools in 2027 during the board's final 2026 meeting. The district will operate two middle schools serving grades six through eight starting in 2027, aligning each with a high school pathway.",
+   "tags": [
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Whitfield"
+   ],
+   "ex": "As part of the Dalton Board of Education’s final public meeting of 2026 on Monday, board members received updates from Dalton Public Schools Superintendent Steven Craft and Assistant Superintendent of",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "MacIntyre Park principal honors Tireless Award, Bulldog Business Partner recipients",
+   "u": "https://timesenterprise.com/2026/12/18/macintyre-park-principal-honors-tireless-award-bulldog-business-partner-recipients/",
+   "s": "timesenterprise.com",
+   "d": "2026-12-18",
+   "sum": "Thomasville City Schools honored Antionea Myles and Leon Smith at a Dec. 15 Board of Education meeting for the Tireless Award and Bulldog Business Partner recognition. Dr. Christina Isaac of MacIntyre Park Middle School nominated them for their support of the school district and its students.",
+   "tags": [
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Thomas"
+   ],
+   "ex": "THOMASVILLE — Officials of Thomasville City Schools honored steadfast supporters both within and outside of the school system at the most recent Board of Education meeting. Members of the board",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Georgia delays Medicaid work requirements until mid-2027",
+   "u": "https://thecurrentga.org/2026/12/18/georgia-delays-medicaid-work-requirements-until-mid-2027/",
+   "s": "The Current",
+   "d": "2026-12-18",
+   "sum": "Georgia delayed Medicaid work requirements until mid-2027, as mandated by H.R. 1, allowing states more time to prepare. The federal rules require most Medicaid recipients aged 19 to 64 to work, attend school, or volunteer 80 hours monthly or prove exemption.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "Georgia has decided to delay the enforcement of new federal Medicaid work requirements until June 30, 2027, to allow state officials and recipients more time to prepare for the transition.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Thomasville City Schools BOE sends off retiring district champion",
+   "u": "https://timesenterprise.com/2026/12/18/thomasville-city-schools-boe-sends-off-retiring-district-champion/",
+   "s": "timesenterprise.com",
+   "d": "2026-12-18",
+   "sum": "THOMASVILLE — The Thomasville City Schools Board of Education bid a fond farewell to a longtime supporter at their most recent meeting. Board members and school system staff offered well",
+   "tags": [
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Thomas"
+   ],
+   "ex": "THOMASVILLE — The Thomasville City Schools Board of Education bid a fond farewell to a longtime supporter at their most recent meeting. Board members and school system staff offered well",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "number 30 not in the source",
+     "number 19 not in the source"
+    ]
+   }
+  },
+  {
+   "t": "Top 10 of 2026: Effingham Makes Property Tax History",
+   "u": "https://www.effinghamherald.net/top-10-stories-2026/top-10-of-2026-effingham-makes-property-tax-history-project-zero-millage-rate-school-district-rincon/",
+   "s": "Effingham Herald",
+   "d": "2026-12-18",
+   "sum": "In 2026, Effingham experienced significant changes in its financial landscape due to sweeping millage rate cuts, Project Zero, proposed tax relief for seniors, and Rincon’s return to property taxation. These measures reshaped the county's property tax system.",
+   "tags": [
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Effingham"
+   ],
+   "ex": "Story No. 2: Sweeping millage rate cuts, Project Zero, proposed tax relief for seniors and Rincon’s return to property taxation reshaped Effingham’s financial landscape in 2026.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Wilcox commissioners raise fire aid, advance trash RFP and approve TSPLOST TIA III Road Projects",
+   "u": "https://cordeledispatch.com/2026/12/18/wilcox-commissioners-raise-fire-aid-advance-trash-rfp-and-approve-tsplost-tia-iii-road-projects/",
+   "s": "Cordele Dispatch",
+   "d": "2026-12-18",
+   "sum": "Wilcox County Board of Commissioners approved increasing fire mutual aid funding to $7,500 per city for 2027, set a timeline for trash RFP, and endorsed road projects for a transportation sales tax during a special meeting on December 15. They also initiated an ordinance to replace solar energy regulations with new energy creation and storage rules.",
+   "tags": [
+    "local",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Wilcox"
+   ],
+   "ex": "Wilcox County Board of Commissioners approved a boost in fire mutual aid funding for the county’s cities, set a timeline for a residential trash bid request and endorsed a list",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "HHS could improve Grants.gov with better data and partner outreach, watchdog finds",
+   "u": "https://fedscoop.com/hhs-improve-grants-data-communication-gao/",
+   "s": "FedScoop",
+   "d": "2026-12-18",
+   "sum": "The GAO found that data on expected awards and total funding was missing or zero for about 40% of HHS Grants.gov listings. The watchdog recommended improvements in data accuracy and partner outreach for the platform.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Data for expected number of awards and total program funding was either missing or displayed as zero for roughly 40% of the listings reviewed, the GAO found.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "With federal pay raise in Congress all but dead, eyes turn to Trump",
+   "u": "https://www.govexec.com/pay-benefits/2026/12/federal-pay-raise-congress-dead-trump/417901/",
+   "s": "Government Executive",
+   "d": "2026-12-18",
+   "sum": "The president has called for federal salaries to remain flat in 2026. He must issue an executive order to implement this plan.",
+   "tags": [
+    "congress",
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The president has previously called for federal salaries to remain flat in 2026, but he still must issue an executive order to implement that plan.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Sumter County Schools celebrates District Spelling Bee Champions",
+   "u": "https://americustimesrecorder.com/2026/12/18/sumter-county-schools-celebrates-district-spelling-bee-champions/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-18",
+   "sum": "Sumter County Schools held its annual District Spelling Bee on Dec. 11, 2026, at Sumter County High School Auditorium. Kylen Hudson, an eighth-grader at Sumter County Middle School, won first place, while Ava Brown, a fourth-grader at AAA, placed second.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "Sumter County Schools held its annual District Spelling Bee on Friday, Dec. 11, 2026, at the Sumter County High School Auditorium.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Reactions mixed as Trump administration settles lawsuit over federal workforce cuts",
+   "u": "https://www.govexec.com/workforce/2026/12/reactions-mixed-trump-lawsuit-federal-workforce-cuts/417903/",
+   "s": "Government Executive",
+   "d": "2026-12-18",
+   "sum": "The Trump administration reached an agreement on federal workforce cuts. Reactions were mixed, with some viewing it as a win for federal workers and others noting it does little to address existing damage.",
+   "tags": [
+    "white house",
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Some see a significant win for federal workers, while others say the agreement does little to address the damage already done.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Americus City Council makes DDA appointment",
+   "u": "https://americustimesrecorder.com/2026/12/18/americus-city-council-makes-dda-appointment/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-18",
+   "sum": "The Americus City Council reappointed Charles Crisp to the Downtown Development Authority after a delayed vote. The reappointment was unanimously approved following a 30-day table period.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "The Americus City Council reappointed Charles Crisp to the Downtown Development Authority. Crisp serves as the Board’s chair.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Qualifying for county commission special election will be in January",
+   "u": "https://moultrieobserver.com/2026/12/18/qualifying-for-county-commission-special-election-will-be-in-january/",
+   "s": "The Moultrie Observer",
+   "d": "2026-12-18",
+   "sum": "A special election will be held March 16, 2027 to fill the unexpired term of the District 4 Colquitt County Commissioner.",
+   "tags": [
+    "elections",
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Colquitt"
+   ],
+   "ex": "A special election will be held March 16, 2027 to fill the unexpired term of the District 4 Colquitt County Commissioner.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "numbers $126, 13 are not together in one sentence of the source"
+    ]
+   }
+  },
+  {
+   "t": "Homeless ministry seeks city partnership",
+   "u": "https://moultrieobserver.com/2026/12/18/homeless-ministry-seeks-city-partnership/",
+   "s": "The Moultrie Observer",
+   "d": "2026-12-18",
+   "sum": "Chris Gore, founder of HOPE Ministry of South Georgia, approached Moultrie City Council on Dec. 15 to seek partnership in serving the homeless, proposing a community center and potential overnight shelter. He requested the city's help in identifying a suitable building for the project and discussed collaboration with local organizations.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Colquitt"
+   ],
+   "ex": "The founder of a local ministry approached Moultrie City Council Tuesday, Dec. 15, asking its help to serve the homeless.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "WATCH: Data center protest; Good Trouble Honors; New MARTA cars; College Park City Council; Atlanta Ballet",
+   "u": "https://saportareport.com/watch-data-center-protest-good-trouble-honors-new-marta-cars-college-park-city-council-atlanta-ballet/media/oli/",
+   "s": "SaportaReport",
+   "d": "2026-12-18",
+   "sum": "Watch this week’s newsletter recap, featuring stories by Delaney Tarr, Adrianne Murchison and Gabi Hart.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Clayton",
+    "Fulton",
+    "Cobb"
+   ],
+   "ex": "Watch this week’s newsletter recap, featuring stories by Delaney Tarr, Adrianne Murchison and Gabi Hart.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "over 60 words"
+    ]
+   }
+  },
+  {
+   "t": "Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort.",
+   "u": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention",
+   "s": "ProPublica",
+   "d": "2026-12-18",
+   "sum": "Utah leaders, including Gov. Spencer Cox, signed the Utah Compact in 2010 promoting immigrant-friendly policies. However, after Trump's 2025 pledge for mass deportations, supporters of the compact largely failed to defend it.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The post Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Georgia Power deal shifts more energy costs onto data centers",
+   "u": "https://georgiarecorder.com/2026/12/16/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/",
+   "s": "Georgia Recorder",
+   "d": "2026-12-17",
+   "sum": "Georgia utility regulators voted unanimously Tuesday to require data centers and other large industrial customers to cover a greater share of electricity costs. The decision adopts a settlement agreement between Georgia Power and the commission’s public interest advocacy staff.",
+   "tags": [
+    "elections"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "Georgia utility regulators voted unanimously Tuesday to require data centers and other large industrial customers to cover a greater share of electricity costs. The Georgia Public Service Commission’s decision adopts a settlement agreement between Georgia Power and the commission’s public interest advocacy staff that o…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Carr Secures Major Win in Fight Against Illegal Robocalls",
+   "u": "https://allongeorgia.com/chattooga-local-news/carr-secures-major-win-in-fight-against-illegal-robocalls/",
+   "s": "allongeorgia.com",
+   "d": "2026-12-17",
+   "sum": "Georgia Attorney General Chris Carr and the Anti-Robocall Multistate Litigation Task Force secured commitments from four major voice service providers to take more rigorous steps against illegal robocalls. The task force, along with industry groups, finalized best practices to prevent illegal calls from reaching consumers, submitting them to the FCC for guidance.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "Georgia Attorney General Chris Carr and the Anti-Robocall Multistate Litigation Task Force have secured commitments from four of the country’s largest voice service providers — Bandwidth, Inteliquent, Peerless, and Lumen — that they, and other providers, will take more rigorous and proactive steps to prevent their cust…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Chattooga County Adopts Resolution Restricting Kratom Sales at Alcohol-Licensed Businesses",
+   "u": "https://allongeorgia.com/chattooga-local-government/chattooga-county-adopts-resolution-restricting-kratom-sales-at-alcohol-licensed-businesses/",
+   "s": "allongeorgia.com",
+   "d": "2026-12-17",
+   "sum": "Chattooga County Sole Commissioner Andy Allen adopted a resolution on December 15, 2026, restricting kratom sales at businesses with alcoholic beverage licenses in unincorporated areas. Affected businesses have until February 1, 2027, to sell remaining inventory.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Chattooga"
+   ],
+   "ex": "Chattooga County has adopted a resolution restricting the sale of kratom-derived products and certain related substances at businesses holding an alcoholic beverage license issued by the county. The resolution was adopted by Sole Commissioner Andy Allen on December 15, 2026, following consideration of the proposal at t…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Congress overrides Trump’s veto, giving Epstein survivors more access to files — and accountability",
+   "u": "https://19thnews.org/2026/12/trump-vetoes-new-epstein-bill/",
+   "s": "The 19th",
+   "d": "2026-12-17",
+   "sum": "Congress overridden President Trump's veto of the Epstein files legislation on Thursday, allowing victims greater access to files and accountability. The override marked the strongest rebuke of Trump by members of his own party on the Epstein files bill.",
+   "tags": [
+    "congress",
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Congress on Thursday decisively rebutted President Donald Trump’s last-minute veto of legislation related to the Epstein files, making law an effort to empower victims to access more files — or sue for them. The legislation releases more files related to the convicted sex offender Jeffrey Epstein, demands more transpar…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "DeKalb County CEO Lorraine Cochran-Johnson appointed to three transition teams of GA Governor-elect Keisha Lance Bottoms",
+   "u": "https://ocgnews.com/dekalb-county-ceo-lorraine-cochran-johnson-appointed-to-three-transition-teams-of-ga-governor-elect-keisha-lance-bottoms/",
+   "s": "ocgnews.com",
+   "d": "2026-12-17",
+   "sum": "DeKalb County CEO Lorraine Cochran-Johnson was appointed to three transition teams of Georgia Governor-elect Keisha Lance Bottoms, Secretary of State-elect Penny Brown Reynolds, and State School Superintendent-elect Lydia Powell. She will serve on the Lower Costs Creating Opportunity Advisory Committee focused on economic development, housing, and natural resources protection.",
+   "tags": [
+    "governor",
+    "schools"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "DeKalb"
+   ],
+   "sw": 1,
+   "ex": "DECATUR, GA– DeKalb County CEO Lorraine Cochran-Johnson has been appointed to serve on the transition teams of Georgia Governor-elect Keisha Lance Bottoms, Secretary of State-elect Penny Brown Reynolds, and State School Superintendent-elect Lydia Powell, contributing her leadership, expertise, and perspective in local…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "How Health, Wellness and Longevity is Shaping Business Resilience in Atlanta",
+   "u": "https://saportareport.com/how-health-wellness-and-longevity-is-shaping-business-resilience-in-atlanta/thought-leadership/commitment-to-community-atl/bank-of-america/",
+   "s": "SaportaReport",
+   "d": "2026-12-17",
+   "sum": "Bank of America's Max Oligario discusses how health and wellness factors are shaping business resilience in Atlanta, emphasizing the need for adaptable employee benefits. A 2026 report shows over a third of U.S. employees have left or considered leaving due to insufficient benefits, with 94% of mothers considering parental leave policies when evaluating jobs.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Fulton",
+    "DeKalb"
+   ],
+   "ex": "By Max Oligario, Georgia Market Executive for Global Commercial Banking at Bank of America Atlanta boardroom conversations about risk often center on external forces: inflation, interest rates, tariffs and regulations. But protecting the company also means protecting its people.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions",
+   "u": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
+   "s": "ProPublica",
+   "d": "2026-12-17",
+   "sum": "The European Union sanctioned Umar Kremlev, a Russian oligarch who funded Donald Trump Jr.'s Bahamas wedding, on Thursday. The sanctions cite his support for actions undermining Ukraine's sovereignty and his financial ties to the Russian government.",
+   "tags": [
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Trump’s GAO pick stopped from receiving confirmation vote, Schumer says",
+   "u": "https://www.govexec.com/management/2026/12/trumps-gao-pick-stopped-receiving-confirmation-vote-schumer-says/417869/",
+   "s": "Government Executive",
+   "d": "2026-12-17",
+   "sum": "Senate Minority Leader Chuck Schumer stated that Senate Democrats in January are committed to following the bipartisan process for selecting an independent Comptroller General. Schumer mentioned that Trump’s GAO nominee was stopped from receiving a confirmation vote.",
+   "tags": [
+    "congress",
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Senate Minority Leader Chuck Schumer previously said Senate Democrats in January “are committed to honoring the longstanding bipartisan process for selecting an independent Comptroller General.”",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Sumter Commissioners request LHOST legislation",
+   "u": "https://americustimesrecorder.com/2026/12/17/sumter-commissioners-request-lhost-legislation/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-17",
+   "sum": "The Sumter County Board of Commissioners’ previous request during the state’s special session to consider legislation for a Local Homestead Option Sales Tax, or LHOST, was not passed. The Board",
+   "tags": [
+    "legislature",
+    "local",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "The Sumter County Board of Commissioners’ previous request during the state’s special session to consider legislation for a Local Homestead Option Sales Tax, or LHOST, was not passed. The Board",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "judging word"
+    ]
+   }
+  },
+  {
+   "t": "Before Homeland Security came to Folkston, there was Homeland, Georgia.",
+   "u": "https://atlpresscollective.com/2026/12/17/folkston-ice-detention-titanium-mine-okefenokee/",
+   "s": "atlpresscollective.com",
+   "d": "2026-12-17",
+   "sum": "In 1970, a strip mine operated near Folkston, Georgia, extracting titanium by dredging a pond that advanced one acre weekly for sixteen years. The process involved cutting, washing, and stacking sand, with most of it discarded as tailings.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Folkston, Georgia, brands itself the “Gateway to the Okefenokee,” the United States’ newest UNESCO World Heritage Site. It is also home to one of ICE’s largest detention centers.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "CDC reinstates 250 employees with layoff notices in ‘limbo’",
+   "u": "https://www.govexec.com/management/2026/12/cdc-reinstates-250-employees-layoff-notices-limbo/417881/",
+   "s": "Government Executive",
+   "d": "2026-12-17",
+   "sum": "The CDC laid off about 30% of its workforce last year through layoffs and voluntary separations. The agency has since reinstated 250 employees who were given layoff notices but remained in a state of limbo.",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "CDC shed about 30% of its workforce last year through a mix of layoffs and voluntary separations incentivized by early retirement offers and the deferred resignation program.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Georgia Farm Bureau elects 2027 Board of Directors",
+   "u": "https://timesenterprise.com/2026/12/17/georgia-farm-bureau-elects-2027-board-of-directors/",
+   "s": "timesenterprise.com",
+   "d": "2026-12-17",
+   "sum": "Georgia Farm Bureau elected its 2027 board of directors on Dec. 8 during the 89th Annual Convention in Jekyll Island. Tom McCall was re-elected to his fourth two-year term as GFB president, having first been elected in 2020.",
+   "tags": [
+    "elections"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Elbert",
+    "Pierce"
+   ],
+   "ex": "MACON — Georgia Farm Bureau (GFB) voting delegates elected the organization’s 2027 board of directors Dec. 8 during the 89th Annual GFB Convention held on Jekyll Island.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Top 10 of 2026: Effingham's $200 Million SPLOST Defeat",
+   "u": "https://www.effinghamherald.net/top-10-stories-2026/top-10-of-2026-effinghams-200-million-splost-defeat-midterm-election-georgia/",
+   "s": "Effingham Herald",
+   "d": "2026-12-17",
+   "sum": "Effingham County's SPLOST referendum failed by 140 votes in 2026, leaving major public projects unfunded. Local governments now face difficult decisions due to the defeat.",
+   "tags": [
+    "elections",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Effingham"
+   ],
+   "ex": "Story No. 3: Effingham County's SPLOST referendum failed by just 140 votes, leaving major public projects unfunded and local governments facing difficult decisions.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "House Votes 415-5 to Override Trump’s Veto of Epstein Records Bill",
+   "u": "https://allongeorgia.com/chattooga-local-news/house-votes-415-5-to-override-trumps-veto-of-epstein-records-bill/",
+   "s": "allongeorgia.com",
+   "d": "2026-12-17",
+   "sum": "The U.S. House voted 415-5 to override Trump’s veto of the Epstein Files Transparency Act II, which requires releasing additional records related to Jeffrey Epstein. The legislation previously passed the House 419-4 and the Senate unanimously, and now returns to the Senate for a two-thirds override vote.",
+   "tags": [
+    "congress",
+    "white house"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The U.S. House voted 415-5 Thursday to override President Donald Trump’s veto of legislation requiring the release of additional records related to Jeffrey Epstein.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Georgia’s approach to Medicaid will soon grow more expensive",
+   "u": "https://capitol-beat.org/2026/12/georgias-approach-to-medicaid-will-soon-grow-more-expensive/",
+   "s": "capitol-beat.org",
+   "d": "2026-12-17",
+   "sum": "ATLANTA — Outgoing Republican Gov. Brian Kemp’s limited alternative to Medicaid expansion will grow more expensive next year because of new federal requirements.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "ATLANTA — Outgoing Republican Gov. Brian Kemp’s limited alternative to Medicaid expansion will grow more expensive next year because of new federal requirements.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "number 1.5 not in the source"
+    ]
+   }
+  },
+  {
+   "t": "Year-end money moves federal employees and retirees should make now",
+   "u": "https://www.govexec.com/pay-benefits/2026/12/year-end-money-moves-federal-employees-and-retirees-should-make-now/417860/",
+   "s": "Government Executive",
+   "d": "2026-12-17",
+   "sum": "From TSP contributions to Medicare deadlines, these final checks can help protect your retirement income in 2027.",
+   "tags": [
+    "agencies",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "From TSP contributions to Medicare deadlines, these final checks can help protect your retirement income in 2027.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: advised, financial, including, meeting, text, highlights"
+    ]
+   }
+  },
+  {
+   "t": "Governor Kemp, state leadership attend forestry groundbreaking",
+   "u": "https://tiftongazette.com/2026/12/17/governor-kemp-state-leadership-attend-forestry-groundbreaking/",
+   "s": "The Tifton Gazette",
+   "d": "2026-12-17",
+   "sum": "Georgia Gov. Brian Kemp and state leadership attended a forestry facility groundbreaking in Valdosta on Dec. 16. The facility, part of Georgia Forestry Innovation, aims to test and commercialize forest technologies, with forestry generating $59.4 billion in annual economic impact in the state.",
+   "tags": [
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "Georgia Gov. Brian Kemp spoke at a local pilot manufacturing facility groundbreaking ceremony on Wednesday, Dec.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done.",
+   "u": "https://www.propublica.org/article/omaha-nebraska-lead-testing-council-bluffs-epa",
+   "s": "ProPublica",
+   "d": "2026-12-17",
+   "sum": "",
+   "tags": [
+    "agencies"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "words not in the source: finding, levels, requiring, compared, omaha's, higher"
+    ]
+   }
+  },
+  {
+   "t": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
+   "u": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek",
+   "s": "ProPublica",
+   "d": "2026-12-16",
+   "sum": "Defense contractor Martin Kao, while CEO of Navatek, allegedly provided illegal campaign contributions to Hawaii Sen. Brian Schatz's 2014 Senate campaign, including payments for campaign items. Kao told FBI in late 2024 that Schatz secured federal funding for Navatek, which later received around $30 million in contracts.",
+   "tags": [
+    "agencies",
+    "elections"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Gov. Kemp: Board Approves $4 Billion Investment by Audi",
+   "u": "https://allongeorgia.com/chattooga-local-news/gov-kemp-board-approves-4-billion-investment-by-audi/",
+   "s": "allongeorgia.com",
+   "d": "2026-12-16",
+   "sum": "On December 7, the Volkswagen Group's supervisory board approved Audi's $4 billion investment in a manufacturing facility at the Middle Georgia Megasite. The investment will create approximately 4,500 new jobs in middle Georgia.",
+   "tags": [
+    "elections",
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "sw": 1,
+   "ex": "On the heels of a unanimous vote on December 7, Governor Brian P. Kemp welcomed the announcement that parent company Volkswagen Group’s supervisory board has unanimously approved the plans for Audi of America’s $4 billion investment in a state-of-the-art manufacturing facility at the Middle Georgia Megasite, delivering…",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Georgia will not enforce federal ban on hemp-derived drinks and other products",
+   "u": "https://thecurrentga.org/2026/12/16/georgia-will-not-enforce-federal-ban-on-hemp-derived-drinks-and-other-products/",
+   "s": "The Current",
+   "d": "2026-12-16",
+   "sum": "Georgia Agriculture Commissioner Tyler Harper announced the state will not enforce a new federal law banning hemp-derived products, continuing under existing state hemp laws. Harper warned the federal rule could harm compliant farmers and businesses and urged Congress to revisit the issue in January.",
+   "tags": [],
+   "also": [
+    {
+     "s": "The Current",
+     "u": "https://thecurrentga.org/2026/12/18/qa-what-the-federal-hemp-ban-means-for-georgia-retailers/",
+     "auto": 1
+    }
+   ],
+   "auto": 1,
+   "co": [
+    "DeKalb",
+    "Fulton"
+   ],
+   "ex": "Outgoing Georgia Agriculture Commissioner Tyler Harper announced that the state will not enforce a new restrictive federal law banning hemp-derived products, continuing to operate under existing state regulations despite warnings about potential federal enforcement and criticism from opponents.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Taxes, 911 system among top concerns for county leaders",
+   "u": "https://thecurrentga.org/2026/12/16/taxes-911-system-among-top-concerns-for-county-leaders/",
+   "s": "The Current",
+   "d": "2026-12-16",
+   "sum": "The Association County Commissioners of Georgia will ask lawmakers to fund upgrades to the state’s outdated 911 system and address discrepancies regarding local option sales taxes and utility franchise fees.",
+   "tags": [
+    "legislature",
+    "local",
+    "budget"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "ex": "The Association County Commissioners of Georgia will ask lawmakers to fund upgrades to the state’s outdated 911 system and address discrepancies regarding local option sales taxes and utility franchise fees.",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "number 2024. not in the source"
+    ]
+   }
+  },
+  {
+   "t": "Rep. Robert Dawson Appointed to Georgia Commission on Civics Education",
+   "u": "https://house-press.com/rep-robert-dawson-appointed-to-georgia-commission-on-civics-education/",
+   "s": "house-press.com",
+   "d": "2026-12-16",
+   "sum": "Rep. Robert Dawson (D-Atlanta) was appointed by House Speaker Jon Burns to the Georgia Commission on Civics Education. The commission, created by Governor Brian Kemp in 2022, includes 17 members, with four appointed by the governor.",
+   "tags": [
+    "legislature"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Screven",
+    "Jackson",
+    "Fulton"
+   ],
+   "ex": "ATLANTA – State Representative Robert Dawson (D-Atlanta) was recently appointed by House Speaker Jon Burns (R-Newington) to serve on the Georgia Commission on Civics Education.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Rep. Floyd Griffin: Lisa Cook is a Daughter of Milledgeville and a Test of American Justice",
+   "u": "https://house-press.com/rep-floyd-griffin-lisa-cook-is-a-daughter-of-milledgeville-and-a-test-of-american-justice/",
+   "s": "house-press.com",
+   "d": "2026-12-16",
+   "sum": "Rep. Floyd Griffin of Milledgeville, Ga., discusses Dr. Lisa D. Cook's ongoing removal from the Federal Reserve Board, noting the Supreme Court's June 29, 2026, ruling that her initial removal attempt lacked proper procedural protections. The administration held another hearing on December 14, 2026, to consider her removal.",
+   "tags": [
+    "legislature",
+    "governor"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Baldwin"
+   ],
+   "ex": "By State Representative Floyd Griffin (D-Milledgeville) (727 words) In August 2025, I wrote an article expressing my support for Federal Reserve Governor Dr. Lisa D.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Commissioner Mark Waddell reflects on serving District 2",
+   "u": "https://americustimesrecorder.com/2026/12/16/commissioner-mark-waddell-reflects-on-serving-district-2/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-16",
+   "sum": "Sumter County Commissioner Mark Waddell stepped down after four terms on Dec. 15, reflecting on 30 years of service. He praised the County's financial improvement and endorsed Commissioner-elect Dr. Shirley Latimore.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "Sumter County Commissioner Mark Waddell is stepping down after four terms as District 2 Commissioner. He addressed the Commission meeting on Dec.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "What to know about the Supreme Court case that could erase E. Jean Carroll’s $83 million defamation win",
+   "u": "https://19thnews.org/2026/12/supreme-court-trump-e-jean-carroll-defamation-case/",
+   "s": "The 19th",
+   "d": "2026-12-16",
+   "sum": "The U.S. Supreme Court will hear part of an appeal regarding E. Jean Carroll's $83 million defamation settlement. The court will determine if the federal government should have represented the president at the time.",
+   "tags": [
+    "courts"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "The U.S. Supreme Court on Wednesday announced it would hear part of an appeal related to an $83 million defamation settlement to E.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Tift County honors retirement of longest serving commissioner",
+   "u": "https://tiftongazette.com/2026/12/16/tift-county-honors-retirement-of-longest-serving-commissioner/",
+   "s": "The Tifton Gazette",
+   "d": "2026-12-16",
+   "sum": "Tift County Board of Commissioners honored Donnie Hester, outgoing District 1 commissioner, at their Dec. 14 meeting, marking the end of his 28-year service. Board Chair Tony McBrayer thanked Hester for his dedication and behind-the-scenes work benefiting the community.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Tift"
+   ],
+   "ex": "The Tift County Board of Commissioners honored the final meeting of one of their longest serving members earlier this week.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Congress must act to preserve Medicare lab testing access",
+   "u": "https://thechampionnewspaper.com/congress-must-act-to-preserve-medicare-lab-testing-access/",
+   "s": "The Champion (DeKalb)",
+   "d": "2026-12-16",
+   "sum": "Regardless of political affiliation, there is one thing that voters in Atlanta and other major U.S. cities can agree on:",
+   "tags": [
+    "elections"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "DeKalb",
+    "Fulton"
+   ],
+   "fed": 1,
+   "ex": "Regardless of political affiliation, there is one thing that voters in Atlanta and other major U.S. cities can agree on:",
+   "ai": {
+    "v": 2,
+    "ok": 0,
+    "m": "Qwen3-8B (Q4_K_M)",
+    "why": [
+     "over 60 words"
+    ]
+   }
+  },
+  {
+   "t": "Tifton renews pledge to serve as City of Civility",
+   "u": "https://tiftongazette.com/2026/12/16/tifton-renews-pledge-to-serve-as-city-of-civility/",
+   "s": "The Tifton Gazette",
+   "d": "2026-12-16",
+   "sum": "Tifton City Council renewed its pledge to serve as a City of Civility during their Dec. 14 meeting. The resolution reaffirms the city's designation through the Georgia Municipal Association’s Embrace Civility program.",
+   "tags": [
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Tift"
+   ],
+   "ex": "The Tifton City Council renewed its commitment to promoting civility within the community at its most recent meeting.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Sumter Commissioners make decision on E911 Center",
+   "u": "https://americustimesrecorder.com/2026/12/16/sumter-commissioners-make-decision-on-e911-center/",
+   "s": "Americus Times-Recorder",
+   "d": "2026-12-16",
+   "sum": "Sumter County Board of Commissioners voted unanimously on Dec. 15 to build its own E911 Center. County Administrator Scott Carver stated the project would save approximately $268,000 annually in operational costs.",
+   "tags": [
+    "elections",
+    "local"
+   ],
+   "also": [],
+   "auto": 1,
+   "co": [
+    "Sumter"
+   ],
+   "ex": "The Sumter County Board of Commissioners voted to build its own E911 Center during the Dec. 15 meeting.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  },
+  {
+   "t": "Sen. Ossoff’s 10-Month Investigation Uncovers Credible Reports of Torture, Severe Human Rights Abuses at Former “Alligator Alcatraz” Detention Facility",
+   "u": "https://allongeorgia.com/chattooga-local-news/sen-ossoffs-10-month-investigation-uncovers-credible-reports-of-torture-severe-human-rights-abuses-at-former-alligator-alcatraz-detention-facility/",
+   "s": "allongeorgia.com",
+   "d": "2026-12-16",
+   "sum": "U.S. Senator Jon Ossoff released a 10-month investigation report uncovering credible reports of torture and severe human rights abuses at the former “Alligator Alcatraz” detention facility in Florida. The report includes accounts of physical abuse, denial of medical care, and inhumane conditions, with the facility closed in June 2026.",
+   "tags": [],
+   "also": [],
+   "auto": 1,
+   "co": [],
+   "lv": "federal",
+   "ex": "Click here to read Sen. Ossoff’s report U.S.",
+   "ai": {
+    "v": 2,
+    "ok": 1,
+    "m": "Qwen3-8B (Q4_K_M)"
+   }
+  }
+ ],
+ "note": "Headlines and the outlets' own excerpts, collected by the crawler from Georgia outlets' news feeds (federal stories, lv federal, also from national outlets' politics feeds); every line links to the story."
+}
